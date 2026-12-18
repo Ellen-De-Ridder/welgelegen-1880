@@ -1,5 +1,5 @@
 # Lab notes
-## A dairy of changes and project progress.
+## A diary of changes and project progress.
 ---
 ### Thursday 17/12
 **Goal**: Refining the argument and setting up my repository. 
@@ -25,7 +25,7 @@
 > 
 > 
 ----
-### Sunday 27/12
+### Sunday 19/12
 - **Goal**:
 - **Result**:
 
