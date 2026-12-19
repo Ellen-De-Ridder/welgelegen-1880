@@ -7,3 +7,4 @@ matplotlib==3.11.2
 rapidfuzz==3.10.0
 ipykernel==7.4.0
 requests==2.34.2
+tqdm==4.70.2
