@@ -18,14 +18,37 @@
 > - SELECTION: Will I be linking ALL the paintings in the catalogue? (183) -> one might argue 'yes', since i want to reconstruct a collection...
 ------
 ### Saturday 19/12
-- **Goal**:
+- **Goal**: Cleaning the catalog data (fixing mistakes), getting Rijksmuseum data on the paintings to see what survives from the catalog today. 
+    - Is the painting present, 
+    - where is it stored (URL)
+    - what do we know about it, and has this changed?
+
+    This will steer the selection process for which descriptions i will be transcribing. This is because I am thinking of mainly transcribing the artworks that are not as "visible" in the current collection anymore - wether they are no longer included in it, contain no image on the website, or have different metadata.
+    
 - **Result**:
+    1) **Environment**: I first used the environment "edition" (Python 3.12) we started in the last class, and placed generally necessary packages in requirements.txt (based on packages we used throughout the class, summarized by AI). 
+
+    2) **Cleaning**: I exported catalog.xlsx to catalog.csv. Corrections are made in the notebook, so catalog.csv itself stays unchanged: a missing link (CID 10), two wrong links (CID 50, 62) and an extra note (CID 128).
+
+    3) **Matching**: I compared my URLs with the Rijksmuseum collection dataset of 2020. 137 of the 183 works matched and had corresponding URLs, and therefore exist in both the Catalog and the current Collection. 37 have a newer type of link that is not in that export, and 9 have no link. A match only proves that the link exists, not that it is the right painting (CID 50 first matched a wrong work). I checked these manually later on and corrected the URLs where needed.
+
+    4) **Fetching**: Using AI, I wrote a script that retreives the museum's current data for the 174 works with a link (19/12/2026). 132 have an image, 42 do not.
+
+    5) **Checking**: Checked 10 works by hand (5 that I was doubtful about, 5 random). Result: the fetching worked as hoped and has correctly combined current data with the data from the 1880 catalogue.
+
+    6) **Comparing 1880 and today**: I closely looked at the full csv and compared the information. Many of the artworks' metadata differ between the 1880 and 2020 collections. With the help of AI, I noted a small number of artworks of which the new information made a significant difference. These are 8 works where the museum contradicts the catalogue: a different place (CID's 18, 42, 47, 169), subject (78) or maker (9, 17, 77) were noted.
+
+    7) **Selection**: not found (9) + no image (42) + changed (8) = 56 works, because 3 are in two groups. This should be a workeable amount of artworks for the edition, in which the descriptions will substitute for a lack of (visual) information in the Rijksmuseum collection.
+
+    **AI use**: Claude supported many elements in the code writing where I was unsure how to implement filterings, create new dataframes etc... It also wrote the matching and fetching scripts, checked links and files and proposed the list of 8 changed works, based on my own highlights. I read and checked all of the output with the original files, no problems were noted. 
+
 
 > ***NEEDS ATTENTION:***
+> - SELECTION: I should organize the 56 works by priority. Maybe capping off to 50 would be more realistic with the time we have, which 6 I will be scrapping needs more thought.
 > 
 > 
 ----
-### Sunday 19/12
+### Sunday 27/12
 - **Goal**:
 - **Result**:
 
