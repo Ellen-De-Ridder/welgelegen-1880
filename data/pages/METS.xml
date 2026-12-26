@@ -1,0 +1,220 @@
+<mets xmlns="http://www.loc.gov/METS/" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <fileSec>
+    
+    <fileGrp USE="export">
+      
+        <file ID="export1">
+          <FLocat xlink:href="p017.xml"/>
+        </file>
+      
+        <file ID="export2">
+          <FLocat xlink:href="p019.xml"/>
+        </file>
+      
+        <file ID="export3">
+          <FLocat xlink:href="p020.xml"/>
+        </file>
+      
+        <file ID="export4">
+          <FLocat xlink:href="p026.xml"/>
+        </file>
+      
+        <file ID="export5">
+          <FLocat xlink:href="p027.xml"/>
+        </file>
+      
+        <file ID="export6">
+          <FLocat xlink:href="p039.xml"/>
+        </file>
+      
+        <file ID="export7">
+          <FLocat xlink:href="p045.xml"/>
+        </file>
+      
+        <file ID="export8">
+          <FLocat xlink:href="p048.xml"/>
+        </file>
+      
+        <file ID="export9">
+          <FLocat xlink:href="p049.xml"/>
+        </file>
+      
+        <file ID="export10">
+          <FLocat xlink:href="p054.xml"/>
+        </file>
+      
+        <file ID="export11">
+          <FLocat xlink:href="p057.xml"/>
+        </file>
+      
+        <file ID="export12">
+          <FLocat xlink:href="p058.xml"/>
+        </file>
+      
+        <file ID="export13">
+          <FLocat xlink:href="p072.xml"/>
+        </file>
+      
+        <file ID="export14">
+          <FLocat xlink:href="p073.xml"/>
+        </file>
+      
+        <file ID="export15">
+          <FLocat xlink:href="p074.xml"/>
+        </file>
+      
+        <file ID="export16">
+          <FLocat xlink:href="p100.xml"/>
+        </file>
+      
+        <file ID="export17">
+          <FLocat xlink:href="p107.xml"/>
+        </file>
+      
+        <file ID="export18">
+          <FLocat xlink:href="p108.xml"/>
+        </file>
+      
+        <file ID="export19">
+          <FLocat xlink:href="p121.xml"/>
+        </file>
+      
+        <file ID="export20">
+          <FLocat xlink:href="p122.xml"/>
+        </file>
+      
+        <file ID="export21">
+          <FLocat xlink:href="p135.xml"/>
+        </file>
+      
+        <file ID="export22">
+          <FLocat xlink:href="p136.xml"/>
+        </file>
+      
+        <file ID="export23">
+          <FLocat xlink:href="p153.xml"/>
+        </file>
+      
+    </fileGrp>
+  </fileSec>
+  <structMap TYPE="physical">
+    <div TYPE="document">
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export1"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export2"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export3"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export4"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export5"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export6"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export7"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export8"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export9"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export10"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export11"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export12"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export13"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export14"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export15"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export16"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export17"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export18"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export19"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export20"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export21"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export22"/>
+      </div>
+      
+      <div TYPE="page">
+        
+        <fptr FILEID="export23"/>
+      </div>
+      
+    </div>
+  </structMap>
+</mets>
