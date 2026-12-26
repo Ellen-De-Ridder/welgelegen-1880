@@ -56,8 +56,13 @@
     - Decided to start with the **transcription of the selection, partially**. This way I can try out how fast the process of HTR and correcting the transcriptions is, before I take on too much to finish before the end of the project. I landed on 23 images to try and process today (about half of the selection).
     - **HTR**: Since the entire selection will take too many credits on Transkribus, I am working with eScriptorium for the project. Searched Zenodo for an appropriate model for printed, 19th century text and landed on CATMuS-print[Large], by Simon Gabay and Clérice Thibault (see https://doi.org/10.5281/zenodo.10592716). I then used the segmentation analysis on the 23 images, and after that followed the transcription with CATMuS. The output was saved, unchanged, to the project folder under data\pages_htr. The file names were adjusted to include "_htr", to signify that these are the result of the automatic transcription. These will not be edited further on. 
         - One **correction for image p017.jpg**: A line without any text zone was included in the xml file. I re-ran the segmentation and transcription on this page so all text would be recognized. I then added the correct xml-file to the folder data\pages_htr.
+    - **HTR Correction**: I started correcting the 23 pages of automatic HTR in eScriptorium, to establish ground truths. After a quick check with AI, I seem to still have missed some details that I will have to correct further. This will have to wait until another day.
+        - I corrected whole pages, also the parts that are not in my selection. This takes a little longer, but it helps me to work in a detailed way.
+        - Some pages contain handwritten notes in the margin (p. 73 and 122). I transcribed these as well.
+        - The current version, still in progress, was saved to the folder data\pages.
+    - **Layout**: I brainstormed about what a user should be able to do in the edition: view the whole collection as a gallery wall, and view the catalogue, with a difference between artworks that are present or absent in the Rijksmuseum today.
+    - **Planning**: I decided to transcribe all 56 works of the selection. My planning was adjusted to this with the help of AI.
 
 > ***NEEDS ATTENTION:***
-> 
-> 
+> - Finish correcting the 23 pages of HTR
 ----
