@@ -48,8 +48,9 @@
 > 
 > 
 ----
-### Sunday 27/12
-- **Goal**:
+### Saturday 26/12
+- **Goal**: Selecting the images from the catalogue (JPEG, one file per page), first OCR output saved (using Transkribus) and a first couple of ground truth checks.
+
 - **Result**:
 
 > ***NEEDS ATTENTION:***
