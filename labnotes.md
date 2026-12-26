@@ -51,7 +51,11 @@
 ### Saturday 26/12
 - **Goal**: Selecting the images from the catalogue (JPEG, one file per page), first OCR output saved (using Transkribus) and a first couple of ground truth checks.
 
-- **Result**:
+- **Result**: 
+    - **Converting images (pdf to jpg)**: The selection of images in the pdf needed to be converted to jpg format for further transcription. I tried to do this via my pdf editor, but this failed. I looked in the course material of week 2 to see if we had seen any python strategies to do that, and we did not. I don't trust conversion websites, so I asked AI (Claude) for help. It converted the images for me and saved them in a new folder within the data folder: welgelegen-1880\data\images.
+    - Decided to start with the **transcription of the selection, partially**. This way I can try out how fast the process of HTR and correcting the transcriptions is, before I take on too much to finish before the end of the project. I landed on 23 images to try and process today (about half of the selection).
+    - **HTR**: Since the entire selection will take too many credits on Transkribus, I am working with eScriptorium for the project. Searched Zenodo for an appropriate model for printed, 19th century text and landed on CATMuS-print[Large], by Simon Gabay and Clérice Thibault (see https://doi.org/10.5281/zenodo.10592716). I then used the segmentation analysis on the 23 images, and after that followed the transcription with CATMuS. The output was saved, unchanged, to the project folder under data\pages_htr. The file names were adjusted to include "_htr", to signify that these are the result of the automatic transcription. These will not be edited further on. 
+        - One **correction for image p017.jpg**: A line without any text zone was included in the xml file. I re-ran the segmentation and transcription on this page so all text would be recognized. I then added the correct xml-file to the folder data\pages_htr.
 
 > ***NEEDS ATTENTION:***
 > 
