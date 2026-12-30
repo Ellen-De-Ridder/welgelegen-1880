@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:41:51.580981+00:00</Created>
+        <LastChange>2026-12-30T13:21:05.464894+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p059.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_65663003"  custom="structure {type:text;}">
+      <Coords points="726,176 720,223 652,212 664,165"/>
+      <TextLine id="eSc_line_4e711a8b" custom="structure {type:default;}">
+        <Coords points="707,172 704,171 694,171 684,168 661,176 655,193 656,208 656,220 684,232 685,232 687,232 688,232 720,220 720,205 719,200 707,172"/>
+        <Baseline points="656,208 720,205"/>
+        <TextEquiv conf="0.999717652797699">
+          <Unicode>59</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_21972bc0"  custom="structure {type:text;}">
+      <Coords points="1143,1052 1182,1111 1266,1133 1260,2029 513,2029 347,2034 303,2066 101,2056 101,1063 171,1037 999,1037"/>
+      <TextLine id="eSc_line_ec330914" custom="structure {type:default;}">
+        <Coords points="1151,1067 1148,1064 1100,1056 1099,1056 1018,1064 112,1058 108,1059 108,1091 106,1104 147,1112 148,1112 274,1106 314,1112 315,1112 460,1107 484,1114 485,1114 486,1114 564,1108 572,1115 573,1115 575,1115 576,1116 720,1116 720,1115 722,1115 742,1108 752,1115 754,1115 755,1115 883,1116 885,1116 1154,1108 1155,1096 1154,1071 1151,1067"/>
+        <Baseline points="108,1091 604,1099 1155,1096"/>
+        <TextEquiv conf="0.9923063205636066">
+          <Unicode>G2. VERTREK VAN PHILIPS II UIT DE NEDERLANDEN.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_283448a0" custom="structure {type:default;}">
+        <Coords points="1250,1129 1236,1125 1223,1122 1155,1123 1154,1123 1152,1123 1143,1130 952,1122 950,1122 949,1122 948,1122 936,1130 907,1123 906,1123 905,1123 609,1129 599,1120 597,1120 596,1120 595,1120 486,1127 465,1119 464,1119 462,1119 461,1119 434,1127 369,1119 367,1119 330,1127 314,1119 312,1119 311,1119 256,1125 220,1118 220,1150 219,1162 1258,1166 1260,1154 1260,1131 1250,1129"/>
+        <Baseline points="220,1150 1260,1154"/>
+        <TextEquiv conf="0.9989568337065274">
+          <Unicode>PHILIPS II, Koning van Spanje en Heer der Nederlanden, keerde</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_ba7a411b" custom="structure {type:default;}">
+        <Coords points="106,1189 105,1201 367,1202 394,1213 395,1213 397,1214 513,1214 513,1213 514,1213 516,1213 524,1206 533,1213 534,1213 536,1213 537,1214 619,1214 619,1213 620,1213 621,1213 632,1205 648,1213 649,1213 651,1213 728,1206 752,1214 754,1214 755,1215 859,1215 859,1214 861,1214 887,1206 899,1214 901,1214 902,1214 1113,1215 1115,1215 1156,1207 1176,1215 1178,1215 1179,1215 1259,1206 1260,1194 1260,1174 1243,1166 1242,1166 1240,1166 1051,1173 1039,1166 1037,1166 1036,1166 1035,1166 694,1171 685,1165 684,1165 683,1165 681,1165 395,1170 332,1162 331,1162 330,1162 310,1169 291,1162 290,1162 171,1162 169,1162 168,1162 167,1162 156,1169 106,1163 106,1189"/>
+        <Baseline points="106,1189 1260,1194"/>
+        <TextEquiv conf="0.9876837432384491">
+          <Unicode>in 1559 uit de tegen ziin gezag zich verzettende provinciën naar Spanje</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_809db30a" custom="structure {type:default;}">
+        <Coords points="106,1229 105,1243 568,1257 569,1258 675,1258 675,1257 676,1257 677,1257 690,1249 743,1257 744,1257 780,1249 795,1258 796,1258 798,1258 799,1258 845,1251 879,1258 881,1258 1256,1250 1258,1235 1256,1215 106,1207 106,1229"/>
+        <Baseline points="106,1229 1258,1235"/>
+        <TextEquiv conf="0.9986404708453587">
+          <Unicode>terug, de landvoogdij opdragende aan zijne zuster MARGARETHA, Hertogin</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_1d096cb7" custom="structure {type:default;}">
+        <Coords points="108,1269 106,1279 291,1282 294,1271 292,1249 108,1246 108,1269"/>
+        <Baseline points="108,1269 294,1271"/>
+        <TextEquiv conf="0.9998083591461182">
+          <Unicode>van Parma.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_c5534ce7" custom="structure {type:default;}">
+        <Coords points="224,1314 223,1326 228,1332 228,1333 230,1333 231,1333 232,1333 272,1326 446,1326 454,1333 455,1333 457,1333 458,1333 587,1326 608,1333 609,1333 611,1334 669,1334 669,1333 671,1333 672,1333 680,1326 703,1333 704,1333 706,1333 739,1326 834,1334 835,1334 1044,1328 1256,1332 1259,1317 1259,1294 1242,1286 1240,1286 1239,1286 891,1293 805,1286 803,1286 743,1293 730,1285 728,1285 727,1285 726,1285 680,1292 632,1285 631,1285 629,1285 611,1293 478,1293 469,1285 468,1285 466,1285 465,1285 464,1285 462,1285 451,1292 395,1285 394,1285 224,1290 224,1314"/>
+        <Baseline points="224,1314 1259,1317"/>
+        <TextEquiv conf="0.996995361124883">
+          <Unicode>»Den 25sten Augustus ging hij te Vlissingen, met een prachtig</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_2de138fe" custom="structure {type:default;}">
+        <Coords points="108,1353 106,1364 247,1372 248,1372 343,1364 418,1372 419,1372 421,1372 447,1364 497,1373 498,1373 500,1373 534,1365 575,1373 576,1374 627,1374 627,1373 628,1373 629,1373 640,1365 664,1373 665,1373 667,1373 715,1365 855,1373 857,1373 858,1373 873,1365 882,1373 883,1373 885,1373 938,1374 940,1374 1258,1365 1259,1357 1258,1336 108,1332 108,1353"/>
+        <Baseline points="108,1353 1259,1357"/>
+        <TextEquiv conf="0.9926907518016759">
+          <Unicode>&quot; gevolg, aan boord eener vloot van negentig schepen, over welke de</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_31b82e7e" custom="structure {type:default;}">
+        <Coords points="108,1392 106,1402 997,1413 998,1413 1259,1406 1260,1397 1260,1376 1230,1368 1228,1368 1227,1368 1088,1374 1025,1368 1024,1368 1022,1368 1008,1374 992,1368 990,1368 989,1368 988,1368 972,1374 913,1366 911,1366 719,1373 669,1365 668,1365 667,1365 652,1372 569,1365 568,1365 366,1370 350,1364 349,1364 347,1364 108,1369 108,1392"/>
+        <Baseline points="108,1392 1260,1397"/>
+        <TextEquiv conf="0.9894926901047046">
+          <Unicode>,Graaf VAN HOORNE, de Admiraal der Nederlanden, het bevel voerde.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_f5988bda" custom="structure {type:default;}">
+        <Coords points="110,1432 110,1451 406,1445 736,1453 738,1453 855,1447 875,1455 877,1455 878,1455 1075,1448 1238,1455 1239,1455 1240,1455 1259,1447 1260,1436 1259,1414 1175,1414 1163,1406 1162,1406 1160,1406 1159,1406 802,1412 784,1405 783,1405 782,1405 780,1405 754,1412 740,1405 739,1405 738,1405 736,1405 735,1405 724,1413 613,1413 577,1405 576,1405 502,1412 427,1404 426,1404 110,1409 110,1432"/>
+        <Baseline points="110,1432 1260,1436"/>
+        <TextEquiv conf="0.9880499690771103">
+          <Unicode>. Voór zijn vertrek bestemde hij onderscheidene giften (gratificatien) voor</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_84b6f9f8" custom="structure {type:default;}">
+        <Coords points="109,1473 109,1487 790,1487 874,1493 875,1493 1256,1487 1258,1477 1256,1456 1035,1449 1033,1449 914,1456 903,1449 902,1449 901,1449 899,1449 898,1449 875,1456 795,1448 794,1448 792,1448 791,1448 782,1456 612,1456 591,1448 589,1448 588,1448 549,1455 538,1448 537,1448 536,1448 534,1448 493,1455 476,1447 474,1447 473,1447 109,1452 109,1473"/>
+        <Baseline points="109,1473 1258,1477"/>
+        <TextEquiv conf="0.9892914204274194">
+          <Unicode>,den Prins van Oranje, de Graven van EGMOND, VAN MEGEN, VAN</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_94290b0a" custom="structure {type:default;}">
+        <Coords points="109,1515 109,1531 1258,1528 1259,1519 1258,1495 109,1491 109,1515"/>
+        <Baseline points="109,1515 1259,1519"/>
+        <TextEquiv conf="0.9445320006276741">
+          <Unicode>,AREMBERG, ¡den Markgraaf VAN BERGEN, en den Heer van GLaION,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_fb46e019" custom="structure {type:default;}">
+        <Coords points="109,1553 109,1569 283,1567 330,1575 331,1575 374,1567 383,1573 385,1573 386,1573 518,1575 520,1575 521,1575 549,1568 795,1576 796,1576 798,1576 831,1568 841,1575 842,1575 843,1575 956,1576 957,1576 1009,1568 1258,1568 1259,1556 1258,1535 109,1532 109,1553"/>
+        <Baseline points="109,1553 1259,1556"/>
+        <TextEquiv conf="0.9884355085999218">
+          <Unicode>,die hem naar Vlissingen uitgeleide gedaan hadden, en den Graaf VAX</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_b7f980e1" custom="structure {type:default;}">
+        <Coords points="110,1595 110,1611 283,1611 283,1595 283,1573 140,1563 139,1563 137,1563 110,1572 110,1595"/>
+        <Baseline points="110,1595 283,1595"/>
+        <TextEquiv conf="0.8880809313721127">
+          <Unicode>» HOORNE.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_fb782e8a" custom="structure {type:default;}">
+        <Coords points="228,1636 228,1651 1256,1650 1258,1639 1256,1615 1206,1607 1204,1607 1044,1614 1025,1607 1024,1607 1022,1607 980,1615 862,1615 853,1607 851,1607 850,1607 849,1607 847,1607 846,1607 834,1614 683,1614 675,1606 673,1606 672,1606 671,1606 669,1606 647,1614 546,1614 537,1606 536,1606 534,1606 533,1606 498,1612 418,1606 417,1606 228,1611 228,1636"/>
+        <Baseline points="228,1636 1258,1639"/>
+        <TextEquiv conf="0.9715393790831932">
+          <Unicode>» Hieruit blijkt welke waarde men aan hiet sprookje moet hechten,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_9dfd5e49" custom="structure {type:default;}">
+        <Coords points="108,1676 108,1690 1263,1690 1263,1676 1263,1656 108,1656 108,1676"/>
+        <Baseline points="108,1676 1263,1676"/>
+        <TextEquiv conf="0.9942208371228642">
+          <Unicode>&quot;dat de Koning op het punt van zich in te schepen, bij zijn afscheid met</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_d30ff482" custom="structure {type:default;}">
+        <Coords points="108,1714 106,1730 426,1734 427,1734 513,1727 655,1734 656,1734 657,1734 684,1727 730,1735 731,1735 732,1735 734,1735 743,1728 783,1735 784,1736 845,1736 845,1735 846,1735 847,1735 857,1728 1020,1735 1021,1735 1022,1735 1024,1735 1035,1728 1143,1728 1178,1735 1179,1735 1259,1727 1260,1716 1259,1696 1200,1688 1199,1688 849,1695 762,1688 760,1688 690,1695 635,1687 633,1687 580,1694 533,1687 532,1687 530,1687 517,1694 453,1687 451,1687 413,1694 383,1687 382,1687 381,1687 108,1692 108,1714"/>
+        <Baseline points="108,1714 1260,1716"/>
+        <TextEquiv conf="0.9915484240357305">
+          <Unicode>,een onvriendelijk gelaat den Prins van Oranje toeduwde, ,, dat hij hem</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e62ad9a0" custom="structure {type:default;}">
+        <Coords points="106,1758 106,1769 557,1775 558,1775 619,1769 672,1775 673,1775 754,1767 807,1774 809,1774 858,1767 1232,1774 1234,1774 1235,1774 1262,1766 1262,1755 1259,1735 1150,1728 1148,1728 1147,1728 1129,1735 1105,1728 1104,1728 1103,1728 1101,1728 1100,1728 1088,1736 984,1736 926,1728 925,1728 851,1735 776,1728 775,1728 774,1728 772,1728 762,1735 552,1730 550,1730 377,1736 323,1730 322,1730 320,1730 296,1736 244,1730 243,1730 242,1730 228,1736 220,1730 219,1730 217,1730 153,1730 152,1730 105,1736 106,1758"/>
+        <Baseline points="106,1758 1262,1755"/>
+        <TextEquiv conf="0.9840153201537973">
+          <Unicode>», voor den man aanzag wiens geheime listen en lagen zoovele hinder¬</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_749b9664" custom="structure {type:default;}">
+        <Coords points="106,1801 106,1809 526,1815 528,1815 529,1815 530,1815 541,1807 584,1815 585,1815 636,1807 647,1815 648,1815 649,1815 651,1817 694,1817 694,1815 822,1807 870,1815 871,1815 873,1815 874,1815 886,1806 930,1814 932,1814 966,1807 986,1814 988,1814 989,1815 1111,1815 1111,1814 1112,1814 1144,1806 1155,1814 1156,1814 1158,1814 1159,1814 1208,1807 1259,1814 1262,1797 1258,1773 1064,1774 1030,1767 1029,1767 807,1775 787,1769 786,1769 784,1769 783,1769 782,1769 772,1777 711,1777 568,1769 566,1769 534,1775 492,1769 490,1769 489,1769 473,1775 260,1770 259,1770 258,1770 236,1777 160,1770 159,1770 105,1778 106,1801"/>
+        <Baseline points="106,1801 1262,1797"/>
+        <TextEquiv conf="0.9886924654245377">
+          <Unicode>»&quot;palen aan de uitvoering zijner plannen in den weg legden, en dat hij</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_957dc578" custom="structure {type:default;}">
+        <Coords points="106,1835 105,1846 1255,1850 1258,1839 1256,1818 1223,1810 1222,1810 1047,1817 969,1810 968,1810 966,1810 950,1817 926,1810 925,1810 924,1810 891,1817 850,1809 849,1809 847,1809 831,1815 800,1809 799,1809 798,1809 770,1815 754,1809 752,1809 751,1809 706,1815 418,1807 417,1807 415,1807 397,1814 369,1807 367,1807 366,1807 365,1807 349,1814 315,1807 314,1807 312,1807 295,1814 246,1807 244,1807 106,1813 106,1835"/>
+        <Baseline points="106,1835 1258,1839"/>
+        <TextEquiv conf="0.9865903963937479">
+          <Unicode>&quot;,de zaken in de war zocht te sturen.&quot;&quot; En toen de Prins antwoordde,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_8faabbc3" custom="structure {type:default;}">
+        <Coords points="109,1875 109,1890 279,1887 307,1894 308,1894 310,1894 311,1894 328,1887 394,1894 395,1894 533,1887 700,1895 702,1895 790,1889 859,1895 861,1895 862,1895 863,1895 873,1889 962,1889 1052,1895 1053,1895 1055,1895 1076,1889 1104,1895 1105,1895 1107,1895 1108,1895 1109,1895 1119,1889 1262,1889 1263,1878 1262,1855 109,1853 109,1875"/>
+        <Baseline points="109,1875 1263,1878"/>
+        <TextEquiv conf="0.9981706125868691">
+          <Unicode>,dat alles op begeerte der Staten geschied was, hem driftig bij de borst</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_caaeed64" custom="structure {type:default;}">
+        <Coords points="108,1917 106,1930 1256,1934 1259,1919 1258,1898 1057,1889 1056,1889 1004,1897 930,1889 929,1889 928,1889 926,1889 914,1898 853,1898 778,1889 776,1889 731,1897 711,1889 710,1889 708,1889 707,1889 683,1894 643,1887 641,1887 557,1895 526,1887 525,1887 524,1887 461,1897 361,1897 338,1887 336,1887 335,1887 334,1887 315,1894 160,1887 159,1887 108,1894 108,1917"/>
+        <Baseline points="108,1917 1259,1919"/>
+        <TextEquiv conf="0.9829173541404832">
+          <Unicode>,vattende en heen en weder schuddende, uitriep: »»Neen, niet de Staten,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_31c07c6d" custom="structure {type:default;}">
+        <Coords points="112,1960 112,1970 232,1968 274,1978 275,1978 276,1978 278,1978 295,1969 302,1976 302,1977 303,1977 304,1977 306,1977 387,1976 473,1961 473,1942 468,1926 350,1933 340,1926 339,1926 338,1926 336,1926 335,1926 308,1934 264,1928 263,1928 262,1928 235,1936 168,1929 167,1929 110,1940 112,1960"/>
+        <Baseline points="112,1960 377,1958 473,1942"/>
+        <TextEquiv conf="0.9228117958359097">
+          <Unicode>»» maar gij, gij, gij&quot;»</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_da84a992" custom="structure {type:default;}">
+        <Coords points="219,2009 217,2024 607,2028 631,2042 632,2042 633,2042 635,2044 673,2044 673,2042 675,2042 676,2042 692,2029 742,2040 743,2040 744,2040 755,2034 914,2044 915,2045 1056,2045 1056,2044 1057,2044 1091,2030 1127,2037 1128,2037 1129,2037 1154,2029 1258,2033 1260,2013 1260,1988 1238,1978 1236,1978 1235,1978 1151,1986 1109,1978 1108,1978 1107,1978 1087,1986 1069,1978 1068,1978 954,1978 953,1978 952,1978 920,1986 909,1977 907,1977 906,1977 849,1977 847,1977 846,1977 845,1977 834,1986 799,1986 787,1977 786,1977 784,1977 783,1977 782,1977 750,1985 703,1977 702,1977 700,1977 675,1985 542,1976 541,1976 540,1976 513,1985 402,1985 394,1977 393,1977 391,1977 390,1977 389,1977 367,1984 219,1984 219,2009"/>
+        <Baseline points="219,2009 1260,2013"/>
+        <TextEquiv conf="0.9921909323105446">
+          <Unicode>AREND. Algemeene Geschiedenis des Vaderlands. Ilde Dl., ade stuk,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6db72821" custom="structure {type:default;}">
+        <Coords points="102,2046 101,2077 238,2074 250,2085 250,2087 251,2087 252,2087 254,2088 307,2088 308,2049 308,2025 287,2017 286,2017 284,2017 231,2024 102,2014 102,2046"/>
+        <Baseline points="102,2046 308,2049"/>
+        <TextEquiv conf="0.9391306589047114">
+          <Unicode>blzz. 88—89.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

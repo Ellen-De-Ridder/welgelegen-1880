@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:43:28.550649+00:00</Created>
+        <LastChange>2026-12-30T13:51:12.734286+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p164.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_a81a9872"  custom="structure {type:text;}">
+      <Coords points="699,154 710,196 688,212 620,207 609,160 628,149"/>
+      <TextLine id="eSc_line_cd4e22c9" custom="structure {type:default;}">
+        <Coords points="698,158 687,153 683,153 671,152 624,161 616,184 616,192 616,205 703,203 703,192 703,179 698,158"/>
+        <Baseline points="616,192 703,192"/>
+        <TextEquiv conf="0.9613031148910522">
+          <Unicode>164</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_f214785c"  custom="structure {type:text;}">
+      <Coords points="1218,256 1244,267 1250,304 1244,490 1139,517 1121,602 1032,618 988,650 727,650 752,662 736,704 636,720 565,757 203,757 187,746 192,657 454,650 411,571 383,559 69,538 69,267 258,256"/>
+      <TextLine id="eSc_line_2e883352" custom="structure {type:default;}">
+        <Coords points="1232,263 1230,261 1188,256 1179,256 1166,256 1152,256 1151,256 1141,261 1112,256 1112,256 1099,256 1085,256 1081,256 1073,263 1036,263 972,256 965,256 952,256 938,256 925,256 924,256 917,261 889,256 885,256 871,256 865,256 802,261 786,256 778,256 764,256 751,256 750,256 676,264 525,264 492,256 484,256 478,256 454,264 438,256 430,256 426,256 397,263 387,256 377,256 363,256 288,261 279,256 270,256 256,256 243,256 230,257 216,257 203,259 189,259 176,260 171,260 163,264 140,261 136,263 123,263 109,264 96,264 82,265 69,265 70,292 70,304 255,311 256,311 366,304 399,311 401,311 470,304 675,309 676,309 718,303 752,309 754,309 787,303 1059,308 1060,308 1061,308 1079,301 1132,308 1133,308 1135,308 1136,308 1147,301 1236,301 1238,288 1235,263 1232,263"/>
+        <Baseline points="70,292 1238,288"/>
+        <TextEquiv conf="0.9997901552814549">
+          <Unicode>de rechterhand in het gras, naar het vee te kijken, bij hem</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_c3b8f2da" custom="structure {type:default;}">
+        <Coords points="72,342 72,352 209,359 211,359 251,352 276,359 278,359 279,359 280,359 295,351 304,358 306,358 307,358 308,358 484,351 517,358 518,358 520,358 542,351 715,356 716,356 718,356 744,348 744,338 743,316 712,305 711,305 710,305 652,315 641,307 641,305 640,305 639,305 637,305 636,305 615,315 562,305 561,305 506,317 481,317 472,308 472,307 470,307 469,307 468,307 410,317 374,317 355,307 354,307 353,307 351,307 320,316 308,308 307,308 306,308 304,308 262,317 191,311 189,311 188,311 187,311 180,316 172,311 171,311 169,311 168,311 167,311 147,317 137,309 137,308 136,308 135,308 133,308 70,312 72,342"/>
+        <Baseline points="72,342 744,338"/>
+        <TextEquiv conf="0.9974952612604414">
+          <Unicode>ligt eene groote rood-aarden kruik.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_5948ae35" custom="structure {type:default;}">
+        <Coords points="189,390 189,400 1238,394 1239,383 1238,356 1220,347 1219,347 1218,347 1145,355 1112,347 1111,347 1109,347 1108,347 1081,355 1068,347 1067,347 1065,347 1064,347 1063,347 1025,356 950,348 949,348 948,348 946,348 934,356 895,348 894,348 893,348 866,355 849,348 847,348 846,348 845,348 815,359 743,359 734,351 732,351 731,351 730,351 685,356 676,350 675,350 673,350 672,350 671,350 647,358 619,350 617,350 616,350 575,359 399,351 398,351 397,351 377,360 200,352 199,352 197,352 196,352 196,354 188,359 189,390"/>
+        <Baseline points="189,390 1239,383"/>
+        <TextEquiv conf="0.9991742150258209">
+          <Unicode>Rechts op den voorgrond staat een ekster bij eenig dierlijk</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_5b72642e" custom="structure {type:default;}">
+        <Coords points="70,435 70,455 133,454 135,454 151,446 188,454 189,455 283,455 283,454 284,454 286,454 296,446 350,452 351,452 393,444 566,452 568,452 661,450 663,450 664,450 675,443 775,450 776,450 845,443 918,450 920,450 921,450 946,443 978,450 980,450 1067,442 1079,450 1080,450 1081,450 1083,451 1147,451 1147,450 1239,439 1239,430 1236,407 1184,407 1171,398 1170,398 1168,398 1167,398 1166,398 1145,406 1022,398 1021,398 1020,398 1018,398 1006,407 945,407 922,399 921,399 920,399 854,407 548,400 546,400 505,410 326,410 147,402 145,402 69,411 70,435"/>
+        <Baseline points="70,435 1239,430"/>
+        <TextEquiv conf="0.999752934773763">
+          <Unicode>overblijfsel; meer naar achteren een man met een kruisnet in</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_2d6dfba9" custom="structure {type:default;}">
+        <Coords points="70,482 70,493 1235,497 1238,478 1235,456 1139,446 1137,446 1136,446 1119,455 1045,455 981,446 980,446 924,456 814,456 767,447 766,447 764,447 763,447 752,455 722,447 720,447 719,447 636,456 605,447 604,447 603,447 601,447 600,447 585,458 497,458 462,447 461,447 460,447 417,456 406,448 405,448 403,448 402,448 357,455 330,448 328,448 327,448 326,448 303,458 270,448 268,448 152,448 151,448 69,459 70,482"/>
+        <Baseline points="70,482 1238,478"/>
+        <TextEquiv conf="0.9998726774070222">
+          <Unicode>een kreekje visschende, in de verte hooi op rooken, molens,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_66dadaac" custom="structure {type:default;}">
+        <Coords points="73,529 73,542 996,541 996,526 993,505 699,495 698,495 696,495 668,503 504,497 406,497 405,497 403,497 402,497 393,505 355,497 354,497 353,497 327,506 252,506 235,497 234,497 232,497 231,497 200,505 169,497 168,497 167,497 165,497 140,505 72,503 73,529"/>
+        <Baseline points="73,529 996,526"/>
+        <TextEquiv conf="0.9998876867086991">
+          <Unicode>vee in de weide, kerktorens en boerenwoningen.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0896a7e4" custom="structure {type:default;}">
+        <Coords points="441,589 441,603 1115,601 1116,586 1115,561 1093,551 1092,551 1091,551 1089,551 1071,561 873,561 783,551 782,551 780,551 779,551 779,553 778,553 771,561 752,553 751,553 750,553 748,553 724,561 671,553 669,553 668,553 645,561 623,553 621,553 620,553 619,553 617,553 608,562 566,562 558,554 558,553 557,553 556,553 455,553 454,553 453,553 451,553 439,559 441,589"/>
+        <Baseline points="441,589 1116,586"/>
+        <TextEquiv conf="0.9901039775680093">
+          <Unicode>Geteekend: E. J. VERBOECKHOVEN Ft.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_77d06567" custom="structure {type:default;}">
+        <Coords points="891,635 891,657 994,652 994,633 992,606 905,597 903,597 902,597 901,597 890,605 891,635"/>
+        <Baseline points="891,635 994,633"/>
+        <TextEquiv conf="0.9997964143753052">
+          <Unicode>1825.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_daa9ecbc" custom="structure {type:default;}">
+        <Coords points="232,656 219,656 205,656 192,656 193,684 193,698 739,696 739,681 738,660 722,652 720,652 719,652 647,658 458,653 457,653 455,653 454,653 445,660 236,654 232,656"/>
+        <Baseline points="193,684 739,681"/>
+        <TextEquiv conf="0.9993280912890579">
+          <Unicode>Tentoonstelling te Haarlem, 1825.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_a0d282c4" custom="structure {type:default;}">
+        <Coords points="192,736 191,753 370,757 371,757 373,757 389,750 419,758 421,758 422,760 422,758 423,758 455,750 570,750 572,738 572,716 552,708 550,708 480,708 478,708 477,708 476,708 476,709 469,714 192,710 192,736"/>
+        <Baseline points="192,736 572,738"/>
+        <TextEquiv conf="0.9882211007855155">
+          <Unicode>Aangekocht voor f 709.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

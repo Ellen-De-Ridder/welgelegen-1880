@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:42:03.501585+00:00</Created>
+        <LastChange>2026-12-30T13:38:49.140641+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p083.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_a89b0a00"  custom="structure {type:text;}">
+      <Coords points="731,187 726,233 663,228 663,187 692,176"/>
+      <TextLine id="eSc_line_b57cc89d" custom="structure {type:default;}">
+        <Coords points="720,184 685,177 679,180 669,181 665,184 665,219 665,231 679,237 680,237 681,237 727,229 727,219 727,196 720,184"/>
+        <Baseline points="665,219 727,219"/>
+        <TextEquiv conf="0.9994834363460541">
+          <Unicode>83</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_29ee1784"  custom="structure {type:text;}">
+      <Coords points="1009,288 1052,304 1064,352 1111,368 1105,404 930,415 833,459 865,490 790,522 795,523 570,523 566,507 529,490 550,454 492,447 464,410 283,404 278,368 320,340 347,288 660,283"/>
+      <TextLine id="eSc_line_55c60deb" custom="structure {type:default;}">
+        <Coords points="1012,289 992,289 990,289 989,289 988,289 988,291 977,300 911,289 910,289 909,289 871,300 807,292 806,292 805,292 803,292 792,300 782,292 780,292 779,292 778,292 776,292 775,292 764,300 738,289 736,289 735,289 734,289 708,300 691,289 690,289 688,289 687,289 631,301 496,291 494,291 493,291 473,301 422,295 421,295 419,295 405,301 397,293 397,292 395,292 394,292 393,292 391,292 390,292 381,299 366,292 365,292 363,292 362,292 340,301 342,335 342,344 433,351 434,351 435,351 437,351 446,344 557,344 577,351 579,351 580,351 627,344 633,350 633,351 635,351 636,351 637,352 688,352 688,351 690,351 691,351 704,343 740,350 742,350 788,343 806,350 807,350 809,350 810,350 827,343 834,348 834,350 835,350 837,350 838,350 839,350 865,343 879,350 881,350 882,350 940,343 949,350 950,350 952,350 953,351 1026,351 1026,350 1028,350 1029,350 1037,342 1037,332 1036,301 1018,292 1012,289"/>
+        <Baseline points="342,335 1037,332"/>
+        <TextEquiv conf="0.9995076090097428">
+          <Unicode>JAN WILLEM PIENEMAN.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_15a6dcc5" custom="structure {type:default;}">
+        <Coords points="1097,367 1018,359 1017,359 1016,359 1014,359 1002,367 989,359 988,359 986,359 985,359 887,367 879,360 879,359 878,359 877,359 875,359 774,366 755,359 754,359 752,359 706,367 651,359 649,359 648,359 647,359 636,367 624,359 623,359 621,359 620,359 619,359 597,367 569,359 568,359 566,359 565,359 564,359 564,360 557,367 541,360 540,360 538,360 537,360 510,367 482,359 481,359 480,359 478,359 477,359 465,368 413,368 295,359 294,359 292,359 280,384 280,388 280,402 332,410 334,410 455,403 545,410 546,410 599,403 1104,404 1105,388 1104,382 1097,367"/>
+        <Baseline points="280,388 1105,388"/>
+        <TextEquiv conf="0.999483180542787">
+          <Unicode>Gedoopt te Abcoude 7 November 1779, overleden te</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_1e288bb5" custom="structure {type:default;}">
+        <Coords points="488,431 488,442 645,448 647,448 886,439 886,428 883,407 829,398 827,398 791,406 771,398 770,398 768,398 732,406 723,398 722,398 720,398 719,398 718,398 696,406 688,398 687,398 685,398 684,398 683,398 681,398 671,407 641,399 640,399 639,399 542,407 502,399 501,399 500,399 498,399 486,406 488,431"/>
+        <Baseline points="488,431 886,428"/>
+        <TextEquiv conf="0.9986516496409541">
+          <Unicode>Amsterdam 8 April 1853.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_4e2e43fd" custom="structure {type:default;}">
+        <Coords points="557,491 557,501 821,506 822,506 823,506 825,506 835,499 835,489 833,466 711,459 710,459 708,459 692,467 556,467 557,491"/>
+        <Baseline points="557,491 835,489"/>
+        <TextEquiv conf="0.999448786763584">
+          <Unicode>Vormde zich-zelf.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_4c0927c6"  custom="structure {type:text;}">
+      <Coords points="1111,1640 1127,1672 1117,1742 1277,1763 1277,1960 1196,1988 1186,2013 1212,2025 1212,2050 1186,2066 631,2066 615,2050 631,2009 597,1997 133,2013 117,1997 117,1640 238,1619"/>
+      <TextLine id="eSc_line_e7d013dc" custom="structure {type:default;}">
+        <Coords points="162,1631 142,1635 122,1639 122,1677 122,1699 156,1713 158,1713 160,1713 162,1713 196,1701 272,1713 274,1677 274,1643 216,1625 214,1625 212,1625 210,1625 208,1625 188,1641 172,1627 162,1631"/>
+        <Baseline points="123,1679 275,1678"/>
+        <TextEquiv conf="0.9955246051152548">
+          <Unicode>94</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_a8441a46" custom="structure {type:default;}">
+        <Coords points="1103,1639 1083,1639 1063,1639 1043,1639 1022,1637 1002,1637 982,1637 962,1637 948,1635 300,1637 302,1677 302,1689 1109,1685 1111,1673 1105,1643 1103,1639"/>
+        <Baseline points="303,1678 1112,1674"/>
+        <TextEquiv>
+          <Unicode>PORTRET VAN MEVROUW JOANNA CORNELIA</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6d5ab767" custom="structure {type:default;}">
+        <Coords points="417,1732 417,1743 972,1742 972,1732 972,1702 928,1692 796,1692 795,1692 794,1692 774,1700 766,1692 764,1692 763,1692 727,1691 726,1691 691,1698 631,1692 629,1692 628,1692 607,1700 449,1694 447,1694 417,1700 417,1732"/>
+        <Baseline points="417,1732 972,1732"/>
+        <TextEquiv conf="0.9970724376348349">
+          <Unicode>ZIESENIS, GEBOREN WATTIER,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6bdca130" custom="structure {type:default;}">
+        <Coords points="1262,1760 1248,1759 1235,1758 1223,1755 1137,1759 1087,1752 1085,1752 1008,1760 941,1754 940,1754 938,1754 913,1760 635,1755 633,1755 632,1755 631,1755 623,1762 544,1755 542,1755 482,1765 270,1765 255,1756 254,1756 252,1756 251,1756 232,1763 234,1790 234,1801 1267,1795 1269,1785 1265,1760 1262,1760"/>
+        <Baseline points="234,1790 1269,1785"/>
+        <TextEquiv conf="0.980756911768842">
+          <Unicode>de mecst beroemde Nederlandsche Tooncelspeelster van haar tijd; zil</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_11dd4825" custom="structure {type:default;}">
+        <Coords points="121,1831 121,1845 1269,1833 1270,1823 1267,1799 1076,1793 1075,1793 1029,1801 890,1794 889,1794 790,1795 788,1795 774,1802 695,1795 694,1795 647,1802 581,1797 580,1797 120,1806 121,1831"/>
+        <Baseline points="121,1831 1270,1823"/>
+        <TextEquiv conf="0.9977318226401486">
+          <Unicode>werd gedoopt in de Roomsch-Katholicke Predikheeren- of Dominicanen¬</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_ce236c69" custom="structure {type:default;}">
+        <Coords points="121,1874 121,1883 1269,1875 1270,1862 1267,1839 1032,1834 1030,1834 944,1841 899,1834 898,1834 807,1835 806,1835 805,1835 795,1842 742,1837 740,1837 739,1837 738,1837 727,1843 504,1838 502,1838 501,1838 468,1846 375,1839 374,1839 373,1839 355,1847 303,1841 302,1841 300,1841 299,1841 288,1849 193,1849 183,1842 181,1842 180,1842 179,1842 120,1850 121,1874"/>
+        <Baseline points="121,1874 1270,1862"/>
+        <TextEquiv conf="0.9993862302406974">
+          <Unicode>kerk, aan den Steiger, te Rotterdam, den 13den Maart 1762, trouwde te</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_b5dbe661" custom="structure {type:default;}">
+        <Coords points="121,1913 121,1921 1270,1914 1271,1906 1270,1883 1073,1875 1072,1875 1016,1883 1001,1877 1000,1877 998,1877 897,1883 859,1877 858,1877 857,1877 838,1883 748,1877 747,1877 746,1877 744,1877 735,1883 593,1878 592,1878 591,1878 570,1885 536,1878 534,1878 478,1885 418,1878 417,1878 415,1878 414,1878 401,1886 244,1879 243,1879 242,1879 240,1879 228,1887 120,1887 121,1913"/>
+        <Baseline points="121,1913 581,1906 1271,1906"/>
+        <TextEquiv conf="0.978679103381706">
+          <Unicode>Amsterdam in de Luthersche kerk den 28sten Juni 1801 met BaRTHoLo¬</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_dfa50422" custom="structure {type:default;}">
+        <Coords points="123,1956 124,1976 153,1965 250,1965 601,1970 603,1970 604,1970 605,1970 616,1962 637,1969 639,1969 640,1969 641,1969 669,1961 734,1968 735,1968 784,1960 842,1968 843,1968 886,1958 899,1966 901,1966 902,1966 903,1966 905,1966 929,1958 950,1966 952,1966 953,1966 1269,1961 1270,1944 1267,1921 1018,1914 1017,1914 1016,1914 984,1922 897,1917 895,1917 894,1917 893,1917 883,1923 830,1917 829,1917 726,1925 633,1919 632,1919 631,1919 629,1919 621,1926 562,1919 561,1919 443,1921 442,1921 441,1921 431,1928 248,1922 247,1922 246,1922 220,1930 137,1925 136,1925 135,1925 121,1930 123,1956"/>
+        <Baseline points="123,1956 1270,1944"/>
+        <TextEquiv conf="0.9986342040319292">
+          <Unicode>MEUS WILHELMUS ZIESENIS, en is overleden te Voorburg den 23sten</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_53175b84" custom="structure {type:default;}">
+        <Coords points="123,1994 123,2008 303,2009 304,1992 302,1969 243,1960 242,1960 240,1960 211,1969 199,1961 197,1961 196,1961 195,1961 193,1961 169,1969 139,1962 137,1962 136,1962 121,1969 123,1994"/>
+        <Baseline points="123,1994 304,1992"/>
+        <TextEquiv conf="0.9998547488992865">
+          <Unicode>April 1827.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0a0ae8fb" custom="structure {type:default;}">
+        <Coords points="1196,2018 1183,2012 1182,2009 1055,2018 1017,2010 1016,2010 965,2018 899,2012 898,2012 897,2012 895,2012 895,2013 887,2020 833,2012 831,2012 830,2012 805,2020 787,2012 786,2012 784,2012 783,2012 746,2021 635,2013 633,2013 632,2013 631,2013 623,2018 621,2029 623,2050 623,2073 826,2073 841,2085 841,2087 842,2087 843,2087 845,2088 911,2088 911,2087 1020,2070 1068,2070 1084,2084 1085,2084 1087,2084 1088,2084 1202,2073 1203,2045 1202,2021 1196,2018"/>
+        <Baseline points="623,2050 1203,2045"/>
+        <TextEquiv conf="0.9977237368241335">
+          <Unicode>Nederlandsche Kunstbode 1876, blz. 185.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

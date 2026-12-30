@@ -1,0 +1,170 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:42:42.169002+00:00</Created>
+        <LastChange>2026-12-30T13:22:05.802096+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p139.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_be8487f9"  custom="structure {type:text;}">
+      <Coords points="715,197 715,249 631,249 620,208 648,192"/>
+      <TextLine id="eSc_line_da602949" custom="structure {type:default;}">
+        <Coords points="628,203 628,235 628,248 637,255 639,255 640,255 641,255 715,245 715,235 708,203 645,195 644,195 643,195 629,201 628,203"/>
+        <Baseline points="628,235 715,235"/>
+        <TextEquiv conf="0.9998107353846232">
+          <Unicode>139</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_fdc129ed"  custom="structure {type:text;}">
+      <Coords points="940,1234 988,1288 1000,1405 1255,1443 1260,1933 1244,2077 90,2072 90,1378 117,1362 330,1362 369,1250 419,1223"/>
+      <TextLine id="eSc_line_a36b01ed" custom="structure {type:default;}">
+        <Coords points="877,1233 863,1231 850,1231 837,1231 823,1231 810,1231 806,1230 792,1235 784,1230 783,1230 771,1230 767,1234 762,1230 756,1230 748,1230 727,1235 681,1229 680,1229 679,1229 660,1237 649,1227 641,1227 623,1237 581,1229 580,1229 579,1229 577,1229 564,1238 556,1230 554,1230 553,1230 509,1227 508,1227 506,1227 505,1227 497,1234 418,1229 417,1229 415,1229 414,1229 409,1233 410,1270 410,1281 508,1286 509,1286 510,1286 530,1279 553,1286 554,1286 556,1286 557,1286 569,1279 576,1286 577,1286 579,1286 580,1286 581,1286 583,1286 597,1278 664,1278 726,1285 727,1285 728,1285 730,1285 730,1284 735,1278 752,1285 754,1285 755,1285 756,1285 770,1278 867,1284 869,1284 870,1284 871,1284 881,1277 899,1284 901,1284 902,1284 903,1284 930,1275 930,1266 928,1237 881,1233 877,1233"/>
+        <Baseline points="410,1270 930,1266"/>
+        <TextEquiv conf="0.9991650621096293">
+          <Unicode>FRANS HASELEER.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_565c2c98" custom="structure {type:default;}">
+        <Coords points="363,1310 363,1322 976,1322 976,1310 976,1288 952,1281 950,1281 897,1281 895,1281 894,1281 893,1281 885,1289 722,1289 710,1281 708,1281 707,1281 706,1281 675,1288 661,1281 660,1281 659,1281 657,1281 656,1281 656,1282 649,1289 592,1289 565,1281 564,1281 562,1281 561,1281 560,1281 550,1289 473,1289 375,1281 374,1281 373,1281 371,1281 363,1286 363,1310"/>
+        <Baseline points="363,1310 976,1310"/>
+        <TextEquiv conf="0.9891892704698775">
+          <Unicode>Geboren te Brussel 10 Augustus 1804.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_311becea" custom="structure {type:default;}">
+        <Coords points="989,1334 354,1332 354,1356 353,1366 989,1370 992,1358 990,1346 989,1334"/>
+        <Baseline points="354,1356 992,1358"/>
+        <TextEquiv conf="0.9852230730983946">
+          <Unicode>Leerling van FRANÇOIS JOSEPI NAVEZ.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_89ab94fd" custom="structure {type:default;}">
+        <Coords points="101,1370 101,1414 101,1429 349,1420 349,1414 349,1392 270,1392 247,1369 247,1368 246,1368 244,1368 149,1365 148,1365 147,1365 145,1365 136,1373 106,1366 101,1370"/>
+        <Baseline points="101,1414 349,1414"/>
+        <TextEquiv conf="0.8938587009906769">
+          <Unicode>157.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_02631504" custom="structure {type:default;}">
+        <Coords points="401,1414 401,1425 911,1424 913,1413 910,1385 866,1374 865,1374 794,1381 768,1374 767,1374 766,1374 764,1374 739,1384 720,1374 719,1374 718,1374 716,1374 715,1374 715,1376 707,1384 669,1384 656,1373 655,1373 653,1373 652,1373 620,1380 584,1373 583,1373 581,1373 560,1384 540,1373 538,1373 435,1373 434,1373 433,1373 399,1385 401,1414"/>
+        <Baseline points="401,1414 913,1413"/>
+        <TextEquiv conf="0.9989050111987374">
+          <Unicode>ESTHER VOOR AHASVEROS.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_df6e60fc" custom="structure {type:default;}">
+        <Coords points="1246,1443 1232,1440 1219,1438 1160,1438 1152,1430 1151,1430 1150,1430 1148,1430 1116,1437 1084,1430 1083,1430 1081,1430 1063,1438 998,1438 990,1430 989,1430 988,1430 986,1430 926,1437 879,1430 768,1430 767,1430 766,1430 764,1430 755,1437 423,1432 422,1432 421,1432 419,1432 410,1438 219,1432 217,1432 216,1432 215,1432 203,1437 204,1463 204,1476 1248,1471 1248,1460 1246,1443 1246,1443"/>
+        <Baseline points="204,1463 1248,1460"/>
+        <TextEquiv conf="0.984746096463039">
+          <Unicode>AHASVEROS, Koning der Perzen, had zijne echtgeuoote VASTHI</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_90aaea5a" custom="structure {type:default;}">
+        <Coords points="92,1501 92,1512 468,1519 469,1519 470,1519 497,1512 548,1519 549,1519 588,1512 667,1519 668,1519 669,1519 696,1511 727,1517 728,1517 730,1517 759,1511 796,1517 798,1517 1246,1511 1247,1499 1244,1480 1207,1472 1206,1472 1204,1472 1182,1479 787,1472 786,1472 784,1472 759,1479 719,1472 718,1472 716,1472 715,1472 706,1479 600,1473 599,1473 597,1473 596,1473 585,1480 157,1473 156,1473 90,1481 92,1501"/>
+        <Baseline points="92,1501 1247,1499"/>
+        <TextEquiv conf="0.9966032533418565">
+          <Unicode>verstooten en ESTHER, cenc Jodin, die bovenmate schoon was, tot</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_2934b175" custom="structure {type:default;}">
+        <Coords points="93,1539 92,1551 1244,1553 1247,1541 1244,1516 93,1516 93,1539"/>
+        <Baseline points="93,1539 1247,1541"/>
+        <TextEquiv conf="0.9852469230399412">
+          <Unicode>vrouw genomen. Na verloop van tijd verhief de Kouing, HAMAN boven al</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_20f68f30" custom="structure {type:default;}">
+        <Coords points="92,1581 92,1595 1246,1593 1246,1581 1246,1560 92,1560 92,1581"/>
+        <Baseline points="92,1581 1246,1581"/>
+        <TextEquiv conf="0.9769890570279324">
+          <Unicode>zijne vorsten, en al de dienaren van ARASVEROS moesten voor IIAMAN</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_0362d51b" custom="structure {type:default;}">
+        <Coords points="92,1618 90,1635 373,1636 375,1622 374,1600 303,1592 302,1592 300,1592 282,1597 272,1591 271,1591 270,1591 268,1591 232,1597 216,1591 215,1591 213,1591 212,1591 211,1591 204,1597 187,1589 185,1589 184,1589 183,1589 181,1589 173,1596 156,1589 155,1589 153,1589 92,1595 92,1618"/>
+        <Baseline points="92,1618 375,1622"/>
+        <TextEquiv conf="0.9994260966777802">
+          <Unicode>de knieën buigen.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_d01e2570" custom="structure {type:default;}">
+        <Coords points="207,1660 205,1670 1243,1679 1246,1664 1246,1640 1220,1630 1219,1630 1218,1630 1112,1636 1087,1630 1085,1630 1084,1630 1043,1639 1001,1630 1000,1630 998,1630 997,1630 982,1640 920,1640 899,1630 898,1630 897,1630 866,1636 853,1628 851,1628 850,1628 819,1628 818,1628 817,1628 815,1628 800,1638 710,1638 688,1628 687,1628 685,1628 684,1628 683,1628 668,1638 644,1630 643,1630 641,1630 640,1630 612,1639 577,1639 565,1630 564,1630 562,1630 561,1630 493,1636 472,1627 470,1627 417,1627 415,1627 414,1627 413,1627 401,1636 340,1630 339,1630 338,1630 320,1636 256,1630 255,1630 207,1635 207,1660"/>
+        <Baseline points="207,1660 1246,1664"/>
+        <TextEquiv conf="0.9802665720062871">
+          <Unicode>Alleen de voedster-vader van ESTHER, MORDECHAÏ, weigerde dit,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_8de42f05" custom="structure {type:default;}">
+        <Coords points="90,1699 89,1710 1243,1715 1246,1703 1244,1680 93,1676 90,1699"/>
+        <Baseline points="90,1699 1246,1703"/>
+        <TextEquiv conf="0.9815722608911819">
+          <Unicode>en HAMAN werd daardpor z0o in toorn ontstoken, dat hij van deu Koning</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_8fbbabe8" custom="structure {type:default;}">
+        <Coords points="89,1742 89,1758 1244,1754 1246,1738 1243,1718 893,1711 891,1711 857,1718 159,1714 157,1714 88,1720 89,1742"/>
+        <Baseline points="89,1742 1246,1738"/>
+        <TextEquiv conf="0.9991539782947965">
+          <Unicode>een bevel wist te bekomen, dat alle Joden in het Perzische rijk, moesten</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_65a83e85" custom="structure {type:default;}">
+        <Coords points="89,1778 88,1795 89,1797 90,1797 90,1798 92,1798 93,1798 94,1798 501,1793 502,1781 501,1760 457,1752 455,1752 287,1758 283,1752 282,1752 282,1751 280,1751 279,1751 278,1751 89,1756 89,1778"/>
+        <Baseline points="89,1778 502,1781"/>
+        <TextEquiv conf="0.9997345972061157">
+          <Unicode>ter dood gebracht worden.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_be4cd081" custom="structure {type:default;}">
+        <Coords points="208,1822 208,1833 710,1839 711,1839 712,1839 728,1831 920,1838 921,1839 1009,1839 1009,1838 1010,1838 1012,1838 1020,1831 1036,1838 1037,1838 1039,1838 1080,1831 1095,1838 1096,1838 1097,1839 1227,1839 1227,1838 1228,1838 1247,1830 1247,1819 1244,1799 1072,1799 1055,1791 1053,1791 1052,1791 969,1798 871,1791 870,1791 869,1791 867,1791 858,1798 838,1791 837,1791 835,1791 834,1791 817,1798 750,1791 748,1791 691,1799 207,1794 208,1822"/>
+        <Baseline points="208,1822 1247,1819"/>
+        <TextEquiv conf="0.9321143778703981">
+          <Unicode>Op aansporing van MoRDeCHAï besloot ESTuER, die in zes-en-</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_3d3e8f48" custom="structure {type:default;}">
+        <Coords points="92,1861 90,1871 1243,1877 1246,1863 1244,1841 92,1838 92,1861"/>
+        <Baseline points="92,1861 1246,1863"/>
+        <TextEquiv conf="0.9941241654796876">
+          <Unicode>dertig dagen niet bij den Koning geroepen was, hoewel schoorvoetende,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_5ee0a9cf" custom="structure {type:default;}">
+        <Coords points="93,1903 93,1915 1244,1917 1247,1899 1244,1879 92,1877 93,1903"/>
+        <Baseline points="93,1903 1247,1899"/>
+        <TextEquiv conf="0.9878254285225502">
+          <Unicode>tot AHASVEROS te gaau, om van hem te verwerven, dat het bevel zou</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_1449fafb" custom="structure {type:default;}">
+        <Coords points="93,1944 93,1957 414,1953 415,1941 413,1919 358,1911 357,1911 243,1919 231,1911 230,1911 228,1911 227,1911 189,1918 92,1914 93,1944"/>
+        <Baseline points="93,1944 415,1941"/>
+        <TextEquiv conf="0.999878676314103">
+          <Unicode>ingetrokken worden.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7e163c68" custom="structure {type:default;}">
+        <Coords points="207,1981 207,1993 1247,1996 1248,1981 1248,1960 1210,1952 1208,1952 1139,1958 1053,1952 993,1952 992,1952 990,1952 989,1952 980,1958 877,1952 875,1952 837,1958 815,1952 814,1952 813,1952 811,1952 787,1958 768,1952 767,1952 766,1952 718,1960 641,1960 632,1952 631,1952 629,1952 628,1952 597,1958 573,1952 572,1952 570,1952 516,1958 472,1952 470,1952 469,1952 451,1958 406,1952 405,1952 207,1954 207,1981"/>
+        <Baseline points="207,1981 1248,1981"/>
+        <TextEquiv conf="0.9991645858838007">
+          <Unicode>Op den derden dag trok zij, na zich door tranen, bidden en vasten</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_668bb84c" custom="structure {type:default;}">
+        <Coords points="1244,1997 93,1997 93,2017 92,2030 1246,2036 1248,2020 1247,2010 1244,1997"/>
+        <Baseline points="93,2017 1248,2020"/>
+        <TextEquiv conf="0.9989186839924918">
+          <Unicode>voorbereid te hebben, hare koninklijke kleederen aan en trad de voorzaal</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_48ba0075" custom="structure {type:default;}">
+        <Coords points="1243,2052 1236,2036 1218,2030 1216,2030 1215,2030 989,2037 978,2030 977,2030 976,2030 974,2030 973,2030 957,2037 913,2030 911,2030 910,2030 894,2037 851,2030 850,2030 849,2030 847,2030 839,2037 831,2030 830,2030 829,2030 767,2030 766,2030 711,2037 702,2030 700,2030 699,2030 698,2030 633,2038 526,2032 525,2032 390,2038 349,2032 347,2032 346,2032 322,2038 275,2032 274,2032 225,2038 173,2032 172,2032 93,2040 94,2061 94,2089 147,2088 148,2088 149,2088 169,2074 223,2076 235,2085 236,2085 238,2085 239,2085 343,2074 454,2087 455,2087 457,2087 474,2077 572,2074 615,2088 616,2088 617,2088 716,2073 796,2085 798,2085 799,2085 837,2073 901,2073 973,2087 974,2087 1083,2077 1154,2087 1155,2087 1246,2078 1247,2058 1246,2052 1243,2052"/>
+        <Baseline points="94,2061 1247,2058"/>
+        <TextEquiv conf="0.992256073884561">
+          <Unicode>van het paleis binnen, recht voor het verblijf des Konings. Deze zat in</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

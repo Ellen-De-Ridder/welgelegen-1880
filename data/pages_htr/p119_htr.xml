@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:42:33.243401+00:00</Created>
+        <LastChange>2026-12-30T13:42:39.865361+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p119.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_9d3228d3"  custom="structure {type:text;}">
+      <Coords points="763,133 768,180 690,191 673,144 692,128"/>
+      <TextLine id="eSc_line_1385e644" custom="structure {type:default;}">
+        <Coords points="758,133 699,128 698,128 696,128 695,128 690,130 679,163 680,172 680,185 762,185 763,169 760,145 758,133"/>
+        <Baseline points="680,172 763,169"/>
+        <TextEquiv conf="0.9998567303021749">
+          <Unicode>119</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_ca6bd697"  custom="structure {type:text;}">
+      <Coords points="1277,240 1303,256 1303,362 1298,388 1260,404 982,438 1014,463 978,480 1175,497 1175,543 898,554 924,570 886,613 716,634 661,672 267,666 262,561 502,534 283,527 244,436 144,426 139,267 167,235"/>
+      <TextLine id="eSc_line_90135bd2" custom="structure {type:default;}">
+        <Coords points="1282,244 1278,241 1128,240 1127,240 1125,240 1124,240 1112,249 1041,249 1006,239 1005,239 1004,239 1002,239 977,249 952,239 950,239 907,239 906,239 905,239 903,239 887,251 827,251 796,239 795,239 794,239 726,249 663,239 661,239 660,239 635,249 528,249 514,239 513,239 512,239 510,239 509,239 493,244 478,237 477,237 476,237 474,237 434,248 369,236 367,236 366,236 342,248 251,248 230,236 228,236 171,236 169,236 159,241 147,256 147,271 145,281 161,291 163,291 164,291 271,284 280,291 282,291 283,291 284,291 522,285 592,292 593,292 648,285 752,293 754,293 869,287 1293,292 1295,276 1293,251 1282,244"/>
+        <Baseline points="147,271 1295,276"/>
+        <TextEquiv conf="0.999824909787429">
+          <Unicode>wilgen groeien, ziet men twee geiten. Aan den rechterkant</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_b5169480" custom="structure {type:default;}">
+        <Coords points="145,317 144,327 271,328 280,336 282,336 283,336 284,336 613,331 625,338 627,338 628,338 629,338 871,331 881,338 882,338 883,338 885,338 1159,332 1274,339 1275,339 1277,339 1290,331 1291,322 1291,299 1271,288 1270,288 1269,288 1022,297 996,288 994,288 993,288 915,297 899,287 898,287 897,287 895,287 894,287 865,296 811,287 810,287 809,287 791,296 764,287 763,287 762,287 700,297 528,297 506,285 505,285 504,285 441,296 377,296 363,285 362,285 361,285 326,285 324,285 323,285 304,296 252,296 234,285 232,285 231,285 230,285 203,295 145,295 145,317"/>
+        <Baseline points="145,317 1291,322"/>
+        <TextEquiv conf="0.9996951695146232">
+          <Unicode>in de weide graast een vospaard. In de verte een boschrijk</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_07e2c4f7" custom="structure {type:default;}">
+        <Coords points="143,380 449,386 450,386 485,379 648,387 649,387 716,380 742,388 743,388 744,388 1097,383 1289,391 1291,371 1290,346 1236,338 1235,338 941,343 813,335 811,335 719,342 671,334 669,334 528,340 508,332 506,332 505,332 504,332 480,339 271,331 270,331 177,338 145,330 144,363 143,380"/>
+        <Baseline points="144,363 1291,371"/>
+        <TextEquiv conf="0.9997235878569181">
+          <Unicode>landschap en aan de overzijde van de vaart eene boerenwoning,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_8a82c182" custom="structure {type:default;}">
+        <Coords points="144,410 143,430 730,430 731,414 730,388 665,379 611,379 609,379 608,379 607,379 597,387 568,379 566,379 565,379 496,386 480,378 478,378 438,378 437,378 435,378 434,378 423,386 383,378 382,378 346,384 336,376 335,376 334,376 332,376 331,376 306,386 256,386 248,378 248,376 247,376 246,376 244,376 243,376 221,384 144,382 144,410"/>
+        <Baseline points="144,410 731,414"/>
+        <TextEquiv conf="0.9997728149096171">
+          <Unicode>tusschen houtgewas verscholen.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_1d6d9e9c" custom="structure {type:default;}">
+        <Coords points="260,458 259,479 299,480 300,480 302,480 303,480 316,472 525,483 526,483 788,475 790,463 790,436 764,428 763,428 726,428 724,428 723,428 722,428 722,430 714,436 690,428 688,428 687,428 685,428 665,436 611,436 603,428 603,427 601,427 600,427 599,427 597,427 584,434 568,427 566,427 565,427 564,427 562,427 562,428 554,435 482,428 481,428 395,434 351,424 350,424 306,431 260,423 260,458"/>
+        <Baseline points="260,458 790,463"/>
+        <TextEquiv conf="0.999925798839993">
+          <Unicode>Donkere regenachtige lucht.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_4e352fec" custom="structure {type:default;}">
+        <Coords points="669,530 669,545 806,551 807,551 887,545 932,551 933,551 974,545 996,551 997,551 998,551 1099,545 1159,551 1160,551 1162,551 1176,543 1176,530 1176,502 981,491 980,491 978,491 977,491 964,501 952,491 950,491 949,491 902,491 901,491 899,491 898,491 885,501 854,491 853,491 851,491 850,491 827,502 792,502 783,493 783,491 782,491 780,491 779,491 722,501 688,491 687,491 685,491 684,491 669,495 669,530"/>
+        <Baseline points="669,530 1176,530"/>
+        <TextEquiv conf="0.9986069425940514">
+          <Unicode>Geteekend: W. VERSCHUUR.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_919094ee" custom="structure {type:default;}">
+        <Coords points="264,559 264,589 263,602 472,611 473,611 885,606 886,593 886,567 839,558 838,558 755,566 738,558 736,558 735,558 601,565 560,557 558,557 557,557 556,557 556,558 548,565 528,558 526,558 525,558 473,565 457,557 455,557 410,557 409,557 407,557 406,557 406,558 399,563 274,558 264,559"/>
+        <Baseline points="264,589 886,593"/>
+        <TextEquiv conf="0.9997803181409836">
+          <Unicode>Tentoonstelling Arti et Amicitiae, 1873.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_e51d620a" custom="structure {type:default;}">
+        <Coords points="260,650 259,665 282,676 283,676 284,676 447,666 465,673 466,673 468,673 500,669 510,677 512,677 513,677 514,677 572,669 655,672 657,653 656,629 550,621 549,621 548,621 546,621 546,622 540,629 460,629 435,619 434,619 433,619 260,625 260,650"/>
+        <Baseline points="260,650 657,653"/>
+        <TextEquiv conf="0.999437531699305">
+          <Unicode>Aangekocht voor f 1000.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>
