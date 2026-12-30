@@ -78,4 +78,4 @@
         - Any and all misprints or spelling mistakes will be written as printed
         - The first 23 pages were corrected in full, as a sample for the CER. On the other 47 pages, only the selected works will be transcribed and corrected due to time constraints.
 
-- **Result**: I now have correct versions of 23 full pages from the catalog. The other 47 pages of the selection are segmented (only the selected artworks, not the whole pages) and subjected to HTR. These are saved in pages_htr, which now contains 70 pages of HTR, describing the 56 selected artworks from the catalog.
+- **Result**: I now have correct versions of 23 full pages from the catalog. The other 47 pages of the selection are segmented (only the selected artworks, not the whole pages) and subjected to HTR. These are saved in pages_htr, which now contains 70 pages of HTR, describing the 56 selected artworks from the catalog. The pages folder now contains 70 pages of HTR-recognized and corrected transcriptions.
