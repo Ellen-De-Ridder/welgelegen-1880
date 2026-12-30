@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:55:09.159763+00:00</Created>
-        <LastChange>2026-12-26T16:46:58.791315+00:00</LastChange>
+        <LastChange>2026-12-30T11:59:26.291428+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p100.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_e82d2f82"  custom="structure {type:text;}">
@@ -157,8 +157,8 @@
       <TextLine id="eSc_line_c360fd84" custom="structure {type:default;}">
         <Coords points="102,1525 102,1532 1265,1532 1266,1523 1265,1496 1191,1495 1174,1485 1172,1485 1116,1485 1115,1485 1113,1485 1112,1485 1099,1495 1080,1485 1079,1485 1077,1485 1076,1485 1056,1493 1028,1485 1026,1485 1025,1485 1024,1485 1022,1485 1010,1495 941,1495 825,1485 823,1485 822,1485 798,1495 764,1485 763,1485 762,1485 760,1485 739,1495 719,1485 718,1485 716,1485 715,1485 714,1485 702,1495 653,1495 553,1485 552,1485 550,1485 528,1495 473,1485 472,1485 390,1495 377,1485 375,1485 374,1485 373,1485 312,1493 283,1485 282,1485 280,1485 279,1485 278,1485 263,1496 101,1496 102,1525"/>
         <Baseline points="102,1525 497,1520 1266,1523"/>
-        <TextEquiv conf="0.997333189574155">
-          <Unicode>van cen buffel, welke haar met de horens in het lichaam</Unicode>
+        <TextEquiv>
+          <Unicode>van een buffel, welke haar met de horens in het lichaam</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_ca8820cd" custom="structure {type:default;}">

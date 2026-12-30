@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:58:56.856561+00:00</Created>
-        <LastChange>2026-12-26T17:02:47.764167+00:00</LastChange>
+        <LastChange>2026-12-30T12:01:17.264231+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p153.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_d90f4174"  custom="structure {type:text;}">
@@ -182,8 +182,8 @@
       <TextLine id="eSc_line_66a26aa7" custom="structure {type:default;}">
         <Coords points="205,1410 205,1422 1236,1416 1238,1406 1235,1382 1174,1382 1163,1373 1162,1373 1160,1373 1159,1373 1158,1373 1141,1381 993,1373 992,1373 883,1382 776,1382 767,1374 766,1374 764,1374 763,1374 720,1381 675,1374 673,1374 672,1374 671,1374 660,1381 549,1374 548,1374 546,1374 528,1384 453,1376 451,1376 450,1376 449,1376 435,1384 407,1376 406,1376 405,1376 312,1384 204,1377 205,1410"/>
         <Baseline points="205,1410 1238,1406"/>
-        <TextEquiv conf="0.9894668628584664">
-          <Unicode>Meer rechts twee bruine hondeu en een witte, een heer</Unicode>
+        <TextEquiv>
+          <Unicode>Meer rechts twee bruine honden en een witte, een heer</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_8a23bd2c" custom="structure {type:default;}">

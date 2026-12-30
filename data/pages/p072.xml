@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:54:02.790095+00:00</Created>
-        <LastChange>2026-12-26T16:31:40.884054+00:00</LastChange>
+        <LastChange>2026-12-30T12:16:23.632587+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p072.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_e3eb80b3"  custom="structure {type:text;}">
@@ -159,16 +159,6 @@
         </TextEquiv>
       </TextLine>
     </TextRegion>
-    <TextRegion id="eSc_textblock_d943e699"  custom="structure {type:text;}">
-      <Coords points="115,1742 373,1747 389,1756 272,1762 303,1785 276,1810 96,1826 90,1758 115,1742"/>
-      <TextLine id="eSc_line_63b6bd4c" custom="structure {type:default;}">
-        <Coords points="218,1743 198,1743 178,1743 158,1743 138,1743 118,1743 104,1747 100,1781 100,1795 222,1811 226,1779 222,1743 218,1743"/>
-        <Baseline points="101,1782 227,1781"/>
-        <TextEquiv>
-          <Unicode>77.</Unicode>
-        </TextEquiv>
-      </TextLine>
-    </TextRegion>
     <TextRegion id="eSc_textblock_1c718203"  custom="structure {type:text;}">
       <Coords points="378,1480 950,1485 1009,1496 1059,1555 1127,1560 1127,1607 940,1646 1004,1672 988,1708 807,1714 747,1740 795,1752 829,1801 891,1811 902,1847 882,1865 1260,1881 1260,2072 454,2077 342,2088 314,2120 96,2120 85,1940 101,1886 207,1875 235,1843 278,1870 464,1865 443,1811 476,1773 465,1752 545,1740 538,1714 358,1703 353,1667 374,1646 346,1612 224,1607 224,1560 308,1549 326,1496 378,1480"/>
       <TextLine id="eSc_line_3c84aa61" custom="structure {type:default;}">
@@ -197,6 +187,13 @@
         <Baseline points="361,1692 990,1690"/>
         <TextEquiv>
           <Unicode>Leerling van Jan Willem Pieneman.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_63b6bd4c" custom="structure {type:default;}">
+        <Coords points="218,1743 198,1743 178,1743 158,1743 138,1743 118,1743 104,1747 100,1781 100,1795 222,1811 226,1779 222,1743 218,1743"/>
+        <Baseline points="101,1782 227,1781"/>
+        <TextEquiv>
+          <Unicode>77.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_73f34d51" custom="structure {type:default;}">

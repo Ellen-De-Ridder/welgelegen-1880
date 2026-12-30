@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:56:54.258694+00:00</Created>
-        <LastChange>2026-12-26T16:53:07.214816+00:00</LastChange>
+        <LastChange>2026-12-30T12:00:13.716437+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p108.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_a5746ba8"  custom="structure {type:text;}">
@@ -259,8 +259,8 @@
       <TextLine id="eSc_line_57b969b1" custom="structure {type:default;}">
         <Coords points="213,1992 213,2001 292,2009 294,2009 350,2000 435,2006 437,2006 438,2006 455,1998 492,2006 493,2006 548,1997 604,2005 605,2005 607,2005 623,1997 629,2004 629,2005 631,2005 632,2005 633,2005 635,2005 653,1996 663,2004 664,2004 665,2004 667,2005 731,2005 731,2004 732,2004 734,2004 744,1994 744,1985 742,1962 318,1960 316,1960 212,1968 213,1992"/>
         <Baseline points="213,1992 744,1985"/>
-        <TextEquiv conf="0.9939066710010651">
-          <Unicode>Aangckocht in 1861 voor f 1000.</Unicode>
+        <TextEquiv>
+          <Unicode>Aangekocht in 1861 voor f 1000.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_4169332f" custom="structure {type:default;}">

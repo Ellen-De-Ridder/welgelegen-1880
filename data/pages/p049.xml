@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:53:12.688907+00:00</Created>
-        <LastChange>2026-12-26T16:21:09.208985+00:00</LastChange>
+        <LastChange>2026-12-30T12:14:35.784598+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p049.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_4077fff9"  custom="structure {type:text;}">
@@ -123,7 +123,7 @@
         <Coords points="1032,982 1029,982 997,987 928,980 926,980 762,986 680,976 679,976 677,976 656,984 413,980 411,980 371,987 327,979 326,979 324,979 323,979 314,988 259,988 244,976 243,976 242,976 196,976 189,978 176,979 163,982 149,984 139,984 136,987 137,1019 137,1040 264,1039 266,1039 267,1039 280,1031 437,1039 438,1039 502,1038 504,1038 505,1038 513,1031 613,1039 615,1039 750,1031 792,1039 794,1039 795,1039 815,1031 1037,1039 1039,1039 1040,1039 1065,1030 1065,1018 1064,988 1044,982 1032,982"/>
         <Baseline points="137,1019 1065,1018"/>
         <TextEquiv conf="0.9701813627512027">
-          <Unicode>438. DE KLEINE VISCHMARKT TE AMSTERDAM.</Unicode>
+          <Unicode>48. DE KLEINE VISCHMARKT TE AMSTERDAM.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_9fa2f2cb" custom="structure {type:default;}">

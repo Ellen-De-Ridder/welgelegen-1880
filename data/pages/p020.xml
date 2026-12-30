@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:52:44.326461+00:00</Created>
-        <LastChange>2026-12-26T15:48:47.939538+00:00</LastChange>
+        <LastChange>2026-12-30T11:51:00.077399+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p020.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_3dfa2899"  custom="structure {type:text;}">
@@ -84,8 +84,8 @@
       <TextLine id="eSc_line_ffe0a4ed" custom="structure {type:default;}">
         <Coords points="205,764 205,780 1063,782 1064,782 1096,774 1096,761 1095,738 1072,728 1071,728 1069,728 952,737 933,728 932,728 930,728 929,728 909,734 881,728 879,728 878,728 877,728 842,737 823,728 822,728 821,728 746,734 695,728 694,728 692,728 691,728 681,736 647,732 645,732 644,732 624,738 595,729 593,729 592,729 591,729 561,738 530,729 529,729 528,729 526,729 498,736 437,729 435,729 371,738 315,729 314,729 312,729 311,729 311,730 300,740 243,740 224,729 223,729 221,729 220,729 219,729 204,737 205,764"/>
         <Baseline points="205,764 1096,761"/>
-        <TextEquiv conf="0.9917780381181965">
-          <Unicode>Aan den rechterkant cen bevallig stadsgezicht.</Unicode>
+        <TextEquiv>
+          <Unicode>Aan den rechterkant een bevallig stadsgezicht.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_c2dd4fd6" custom="structure {type:default;}">
@@ -99,7 +99,7 @@
         <Coords points="760,872 760,887 1100,884 1100,872 1100,849 964,848 956,840 954,840 953,840 952,840 874,847 858,839 857,839 829,839 827,839 826,839 825,839 825,840 817,848 796,839 795,839 794,839 760,844 760,872"/>
         <Baseline points="760,872 1100,872"/>
         <TextEquiv>
-          <Unicode>G. Craeijenvanger.</Unicode>
+          <Unicode>G. Craijenvanger.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_310e6ae4" custom="structure {type:default;}">

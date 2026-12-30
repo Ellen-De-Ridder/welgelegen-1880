@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:55:24.798235+00:00</Created>
-        <LastChange>2026-12-26T16:49:17.196328+00:00</LastChange>
+        <LastChange>2026-12-30T11:59:47.901892+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p107.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_111cb2d1"  custom="structure {type:text;}">
@@ -22,7 +22,7 @@
         <Coords points="1230,287 1216,287 1203,287 1190,287 1176,287 1163,287 1150,287 1136,287 1123,287 1109,287 1096,285 1083,285 1069,285 1065,285 1056,285 1043,285 1029,285 1016,285 1002,285 989,285 862,285 857,284 855,284 842,283 829,283 817,283 813,284 800,283 788,283 775,283 762,283 748,283 735,283 722,283 708,281 695,281 683,281 636,284 525,280 521,280 508,280 494,280 481,280 468,280 454,279 445,279 427,284 398,279 387,279 374,279 361,279 347,279 334,279 332,277 131,283 120,284 106,285 93,287 80,284 80,308 80,320 1234,320 1234,308 1234,287 1230,287"/>
         <Baseline points="80,308 1234,308"/>
         <TextEquiv>
-          <Unicode>sterke Gobora, tastte daarop, met deu majoor De LEEUW, de verschan-</Unicode>
+          <Unicode>sterke Gobora, tastte daarop, met den majoor De Leeuw, de verschan-</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_19d60f93" custom="structure {type:default;}">

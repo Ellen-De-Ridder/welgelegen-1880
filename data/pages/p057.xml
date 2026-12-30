@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:53:29.469449+00:00</Created>
-        <LastChange>2026-12-26T16:25:46.471096+00:00</LastChange>
+        <LastChange>2026-12-30T11:54:56.852196+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p057.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_076c1f0e"  custom="structure {type:text;}">
@@ -223,8 +223,8 @@
       <TextLine id="eSc_line_badfdd25" custom="structure {type:default;}">
         <Coords points="1238,1895 1224,1895 1211,1895 1198,1894 1184,1894 1171,1893 1158,1893 1144,1893 1131,1891 1117,1891 1104,1890 1099,1890 1072,1893 1056,1889 1051,1889 1037,1889 1025,1887 1008,1893 922,1886 921,1886 920,1886 901,1893 869,1886 867,1886 723,1895 573,1895 562,1886 561,1886 560,1886 558,1886 509,1894 466,1886 465,1886 370,1894 353,1887 351,1887 350,1887 208,1891 209,1930 209,1940 1242,1942 1244,1928 1242,1894 1238,1895"/>
         <Baseline points="209,1930 1244,1928"/>
-        <TextEquiv conf="0.9943271255493165">
-          <Unicode>Gezicht op het IJ aan den Buitenkant te Amsterdam.</Unicode>
+        <TextEquiv>
+          <Unicode>Gezicht op het IJ aan den Buitenkant te Amsterdam,</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_b9d430fb" custom="structure {type:default;}">

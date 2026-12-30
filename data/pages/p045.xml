@@ -3,9 +3,19 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:52:58.751590+00:00</Created>
-        <LastChange>2026-12-26T16:13:33.608884+00:00</LastChange>
+        <LastChange>2026-12-30T12:15:43.537911+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p045.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_57621b8f"  custom="structure {type:text;}">
+      <Coords points="644,181 694,181 699,228 636,228 644,181"/>
+      <TextLine id="eSc_line_3942d425" custom="structure {type:default;}">
+        <Coords points="691,185 677,181 676,181 663,181 659,181 647,184 636,208 636,216 636,229 695,232 696,216 696,203 691,185"/>
+        <Baseline points="636,216 696,216"/>
+        <TextEquiv conf="0.9996645748615265">
+          <Unicode>45</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
     <TextRegion id="eSc_textblock_d969e152"  custom="structure {type:text;}">
       <Coords points="520,283 1234,288 1239,757 1139,800 1116,848 845,853 796,864 800,891 758,896 668,885 706,880 677,869 550,869 480,811 80,800 74,304 106,288 520,283"/>
       <TextLine id="eSc_line_55c104c1" custom="structure {type:default;}">
@@ -74,8 +84,8 @@
       <TextLine id="eSc_line_b8120c9e" custom="structure {type:default;}">
         <Coords points="82,738 82,753 1190,758 1191,758 1235,750 1235,736 1232,714 1191,705 1190,705 1123,713 783,705 782,705 780,705 779,705 767,714 647,714 504,706 502,706 258,714 104,706 102,706 101,706 81,714 82,738"/>
         <Baseline points="82,738 1235,736"/>
-        <TextEquiv conf="0.9988955380552906">
-          <Unicode>vischboer en eene vischvrouw en een knaapje met eene porte¬</Unicode>
+        <TextEquiv>
+          <Unicode>vischboer en eene vischvrouw en een knaapje met eene porte-</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_2cfdce16" custom="structure {type:default;}">
@@ -89,22 +99,19 @@
         <Coords points="528,832 528,845 1115,845 1115,832 1115,804 1100,796 1099,796 1097,796 1025,796 1024,796 1022,796 1021,796 1009,805 897,796 895,796 894,796 893,796 893,797 883,807 796,807 783,796 782,796 780,796 710,796 708,796 707,796 672,805 637,796 636,796 635,796 633,796 632,796 623,804 591,797 589,797 588,797 572,805 548,796 546,796 545,796 544,796 528,804 528,832"/>
         <Baseline points="528,832 1115,832"/>
         <TextEquiv conf="0.955515577395757">
-          <Unicode>Geteekend: B.. vAN HOVE. 1827.</Unicode>
-        </TextEquiv>
-      </TextLine>
-    </TextRegion>
-    <TextRegion id="eSc_textblock_57621b8f"  custom="structure {type:text;}">
-      <Coords points="644,181 694,181 699,228 636,228 644,181"/>
-      <TextLine id="eSc_line_3942d425" custom="structure {type:default;}">
-        <Coords points="691,185 677,181 676,181 663,181 659,181 647,184 636,208 636,216 636,229 695,232 696,216 696,203 691,185"/>
-        <Baseline points="636,216 696,216"/>
-        <TextEquiv conf="0.9996645748615265">
-          <Unicode>45</Unicode>
+          <Unicode>Geteekend: B.. van Hove. 1827.</Unicode>
         </TextEquiv>
       </TextLine>
     </TextRegion>
     <TextRegion id="eSc_textblock_fbca02a3"  custom="structure {type:text;}">
       <Coords points="484,919 843,924 930,978 1196,994 1191,1030 978,1051 934,1074 972,1084 966,1120 833,1149 891,1191 891,1243 866,1266 1244,1288 1244,1794 929,1849 1116,1897 1121,1949 823,1960 784,2008 609,2013 549,2061 197,2050 197,1859 80,1831 74,1357 90,1288 139,1275 90,1249 85,1165 117,1149 447,1159 465,1133 358,1120 363,1068 324,1040 133,1035 117,1004 139,983 399,978 422,971 427,935 484,919"/>
+      <TextLine id="eSc_line_93606d06" custom="structure {type:default;}">
+        <Coords points="858,933 815,924 739,924 738,924 736,924 703,936 609,925 608,925 565,935 548,924 546,924 545,924 544,924 542,924 522,935 500,928 498,928 497,928 496,928 481,935 474,928 474,927 473,927 472,927 470,927 469,927 451,933 451,967 450,979 698,979 712,986 714,986 715,986 871,978 873,970 871,941 866,939"/>
+        <Baseline points="451,967 873,970"/>
+        <TextEquiv>
+          <Unicode>JAN HULSWIT.</Unicode>
+        </TextEquiv>
+      </TextLine>
       <TextLine id="eSc_line_7e4f3cf9" custom="structure {type:default;}">
         <Coords points="1179,992 132,992 123,1010 123,1015 123,1031 1192,1031 1192,1015 1192,1000 1179,992"/>
         <Baseline points="123,1015 1192,1015"/>
@@ -112,11 +119,11 @@
           <Unicode>Geboren te Nieuwer-Amstel 11 April 1766, overleden te Amsterdam</Unicode>
         </TextEquiv>
       </TextLine>
-      <TextLine id="eSc_line_93606d06" custom="structure {type:default;}">
-        <Coords points="866,939 858,933 815,924 739,924 738,924 736,924 703,936 609,925 608,925 565,935 548,924 546,924 545,924 544,924 542,924 522,935 500,928 498,928 497,928 496,928 481,935 474,928 474,927 473,927 472,927 470,927 469,927 451,933 451,967 450,979 698,979 712,986 714,986 715,986 871,978 873,970 871,941 866,939"/>
-        <Baseline points="451,967 873,970"/>
-        <TextEquiv conf="0.9612307647864023">
-          <Unicode>JAR HULSWIT.</Unicode>
+      <TextLine id="eSc_line_775d5651" custom="structure {type:default;}">
+        <Coords points="525,1058 525,1067 537,1074 538,1074 540,1074 541,1074 542,1074 550,1067 595,1074 596,1074 704,1067 778,1074 779,1074 780,1074 806,1066 806,1058 806,1035 525,1034 525,1058"/>
+        <Baseline points="525,1058 806,1058"/>
+        <TextEquiv conf="0.9996453933417797">
+          <Unicode>8 Augustus 1822.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_72b97984" custom="structure {type:default;}">
@@ -124,13 +131,6 @@
         <Baseline points="358,1110 962,1110"/>
         <TextEquiv>
           <Unicode>Leerling van Pieter Barbiers Pzn.</Unicode>
-        </TextEquiv>
-      </TextLine>
-      <TextLine id="eSc_line_775d5651" custom="structure {type:default;}">
-        <Coords points="525,1058 525,1067 537,1074 538,1074 540,1074 541,1074 542,1074 550,1067 595,1074 596,1074 704,1067 778,1074 779,1074 780,1074 806,1066 806,1058 806,1035 525,1034 525,1058"/>
-        <Baseline points="525,1058 806,1058"/>
-        <TextEquiv conf="0.9996453933417797">
-          <Unicode>8 Augustus 1822.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_072746b8" custom="structure {type:default;}">
@@ -245,18 +245,18 @@
           <Unicode>Er komt eene zware bui opzetten.</Unicode>
         </TextEquiv>
       </TextLine>
-      <TextLine id="eSc_line_7e8109fd" custom="structure {type:default;}">
-        <Coords points="204,1988 204,2010 784,2005 784,1988 784,1964 768,1956 767,1956 766,1956 706,1957 704,1957 703,1957 695,1965 661,1965 653,1957 653,1956 652,1956 651,1956 649,1956 589,1962 569,1956 568,1956 566,1956 565,1956 564,1956 550,1964 204,1957 204,1988"/>
-        <Baseline points="204,1988 784,1988"/>
-        <TextEquiv conf="0.9998431869915554">
-          <Unicode>Tentoonstelling te Amsterdam, 1820.</Unicode>
-        </TextEquiv>
-      </TextLine>
       <TextLine id="eSc_line_d874e112" custom="structure {type:default;}">
         <Coords points="679,1937 679,1960 870,1958 871,1958 898,1950 1115,1956 1117,1934 1116,1907 1076,1895 1075,1895 1073,1895 1000,1906 989,1897 989,1895 988,1895 986,1895 920,1895 918,1895 917,1895 894,1907 854,1901 853,1901 805,1907 790,1897 788,1897 787,1897 786,1897 784,1897 752,1907 694,1897 692,1897 691,1897 690,1897 677,1906 679,1937"/>
         <Baseline points="679,1937 1117,1934"/>
         <TextEquiv conf="0.9796238049216892">
           <Unicode>Geteekend : J. H. 1807.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7e8109fd" custom="structure {type:default;}">
+        <Coords points="204,1988 204,2010 784,2005 784,1988 784,1964 768,1956 767,1956 766,1956 706,1957 704,1957 703,1957 695,1965 661,1965 653,1957 653,1956 652,1956 651,1956 649,1956 589,1962 569,1956 568,1956 566,1956 565,1956 564,1956 550,1964 204,1957 204,1988"/>
+        <Baseline points="204,1988 784,1988"/>
+        <TextEquiv conf="0.9998431869915554">
+          <Unicode>Tentoonstelling te Amsterdam, 1820.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_5ca69bc4" custom="structure {type:default;}">

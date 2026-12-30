@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:52:33.331064+00:00</Created>
-        <LastChange>2026-12-26T15:42:49.387255+00:00</LastChange>
+        <LastChange>2026-12-30T12:05:03.835597+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p019.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_2d6d8a3c"  custom="structure {type:text;}">
@@ -193,14 +193,14 @@
         <Coords points="141,1561 141,1569 160,1579 161,1579 163,1579 164,1579 165,1579 179,1571 243,1579 244,1579 306,1577 307,1577 308,1577 319,1569 365,1577 366,1577 411,1569 564,1576 565,1576 566,1576 588,1567 588,1557 587,1527 546,1516 545,1516 544,1516 473,1523 433,1515 431,1515 430,1515 410,1523 377,1515 375,1515 374,1515 373,1515 347,1527 232,1517 231,1517 230,1517 213,1527 200,1517 199,1517 197,1517 196,1517 195,1517 175,1528 163,1517 161,1517 160,1517 159,1517 157,1517 156,1517 140,1527 141,1561"/>
         <Baseline points="141,1561 588,1557"/>
         <TextEquiv>
-          <Unicode>Carel Jacobus</Unicode>
+          <Unicode>CAREL JACOBUS</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_b906bbce" custom="structure {type:default;}">
         <Coords points="282,1622 282,1628 429,1635 430,1635 431,1635 455,1626 455,1619 453,1591 425,1591 409,1576 407,1576 406,1576 405,1576 351,1584 326,1575 324,1575 323,1575 288,1580 287,1580 286,1580 286,1581 284,1581 280,1585 282,1622"/>
         <Baseline points="282,1622 455,1619"/>
         <TextEquiv>
-          <Unicode>Behr.</Unicode>
+          <Unicode>BEHR.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_7586356f" custom="structure {type:default;}">
@@ -235,14 +235,14 @@
         <Coords points="1211,1523 1198,1521 1184,1519 1171,1517 1111,1517 1088,1511 1087,1511 1085,1511 1043,1517 1029,1511 1028,1511 1026,1511 903,1520 905,1556 905,1564 933,1572 934,1572 936,1572 989,1565 1004,1572 1005,1572 1006,1572 1008,1572 1009,1572 1009,1571 1010,1571 1016,1564 1104,1571 1105,1571 1107,1571 1108,1571 1108,1569 1116,1563 1202,1569 1203,1569 1204,1569 1220,1560 1220,1552 1216,1523 1211,1523"/>
         <Baseline points="905,1556 1220,1552"/>
         <TextEquiv>
-          <Unicode>Gijsbertus</Unicode>
+          <Unicode>GIJSBERTUS</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_3073dd75" custom="structure {type:default;}">
         <Coords points="1248,1591 1246,1579 1137,1579 1117,1569 1116,1569 1115,1569 1113,1569 1112,1569 1101,1576 1041,1571 1040,1571 1039,1571 1037,1571 1037,1572 1030,1579 962,1579 893,1571 891,1571 890,1571 861,1580 862,1616 862,1627 1254,1624 1254,1614 1251,1579 1248,1579 1248,1591"/>
         <Baseline points="862,1616 1254,1614"/>
         <TextEquiv>
-          <Unicode>Craeyvanger.</Unicode>
+          <Unicode>CRAEYVANGER.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_0899a240" custom="structure {type:default;}">

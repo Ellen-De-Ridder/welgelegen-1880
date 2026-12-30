@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:53:46.468295+00:00</Created>
-        <LastChange>2026-12-26T16:28:06.500021+00:00</LastChange>
+        <LastChange>2026-12-30T12:15:02.850426+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p058.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_4db3a8a1"  custom="structure {type:text;}">
@@ -91,8 +91,8 @@
       <TextLine id="eSc_line_ba9a4b2f" custom="structure {type:default;}">
         <Coords points="120,816 119,836 260,829 312,839 314,839 389,829 405,840 406,840 407,840 409,841 492,841 492,840 493,840 530,831 659,831 660,819 659,794 403,782 402,782 401,782 399,782 399,784 390,793 359,781 358,781 331,781 330,781 328,781 327,781 327,782 316,793 292,793 282,782 282,781 280,781 279,781 278,781 276,781 255,790 120,790 120,816"/>
         <Baseline points="120,816 660,819"/>
-        <TextEquiv conf="0.983543716095112">
-          <Unicode>genaamd , De Slijpsteenen&quot;.</Unicode>
+        <TextEquiv>
+          <Unicode>genaamd ,,De Slijpsteenen&quot;.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_d070542c" custom="structure {type:default;}">
@@ -151,7 +151,7 @@
         <Coords points="469,1364 469,1380 949,1378 949,1364 949,1342 469,1342 469,1364"/>
         <Baseline points="469,1364 949,1364"/>
         <TextEquiv>
-          <Unicode>Jean Augustin Daiwalle.</Unicode>
+          <Unicode>Jean Augustin Daiwaille.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_76fa97b0" custom="structure {type:default;}">
@@ -164,8 +164,8 @@
       <TextLine id="eSc_line_487591d9" custom="structure {type:default;}">
         <Coords points="529,1456 528,1464 879,1467 882,1459 881,1426 790,1418 788,1418 730,1425 690,1417 688,1417 529,1422 529,1456"/>
         <Baseline points="529,1456 882,1459"/>
-        <TextEquiv conf="0.9798037012418112">
-          <Unicode>HUISELIK GELUK.</Unicode>
+        <TextEquiv>
+          <Unicode>HUISELIJK GELUK.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_9f5e0f27" custom="structure {type:default;}">
@@ -228,7 +228,7 @@
         <Coords points="124,1926 124,1937 649,1942 651,1942 652,1942 679,1936 695,1942 696,1942 698,1942 747,1934 776,1941 778,1941 779,1941 1295,1933 1297,1921 1295,1897 1263,1886 1262,1886 1260,1886 1259,1886 1224,1897 1143,1897 1129,1886 1128,1886 1127,1886 1125,1886 1001,1897 960,1889 958,1889 957,1889 928,1897 914,1889 913,1889 911,1889 910,1889 909,1889 907,1889 895,1898 850,1898 831,1887 830,1887 829,1887 827,1887 809,1897 681,1898 655,1889 653,1889 652,1889 612,1898 579,1889 577,1889 460,1889 458,1889 457,1889 438,1897 418,1889 417,1889 415,1889 414,1889 385,1901 326,1901 312,1890 311,1890 310,1890 308,1890 123,1894 124,1926"/>
         <Baseline points="124,1926 1297,1921"/>
         <TextEquiv conf="0.9983788841757281">
-          <Unicode>Hij houdt in de linkerhand een aarden test, gereed om ziin</Unicode>
+          <Unicode>Hij houdt in de linkerhand een aarden test, gereed om zijn</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_a2094486" custom="structure {type:default;}">
@@ -256,7 +256,7 @@
         <Coords points="123,2115 123,2147 153,2148 155,2148 156,2148 157,2148 171,2139 184,2148 185,2148 187,2148 188,2149 217,2149 217,2148 219,2148 220,2148 234,2139 323,2139 419,2151 421,2151 422,2151 423,2151 437,2141 461,2148 462,2148 464,2148 541,2137 566,2149 568,2149 569,2151 700,2151 700,2149 702,2149 703,2149 724,2137 748,2137 807,2149 809,2151 905,2151 905,2149 906,2149 948,2136 973,2143 974,2143 976,2143 1088,2136 1108,2148 1109,2148 1111,2148 1112,2148 1113,2148 1150,2136 1248,2148 1250,2148 1298,2144 1298,2111 1297,2088 1270,2077 1269,2077 1267,2077 1226,2087 1194,2077 1192,2077 1097,2077 1096,2077 1043,2087 1017,2077 1016,2077 1014,2077 1013,2077 993,2088 855,2088 831,2078 830,2078 829,2078 827,2078 826,2078 810,2089 772,2089 747,2078 746,2078 744,2078 743,2078 724,2088 698,2078 696,2078 695,2078 694,2078 673,2089 633,2089 597,2078 596,2078 595,2078 593,2078 564,2088 518,2081 517,2081 447,2089 422,2080 421,2080 419,2080 418,2080 390,2089 326,2080 324,2080 323,2080 291,2089 204,2080 203,2080 121,2087 123,2115"/>
         <Baseline points="123,2115 1298,2111"/>
         <TextEquiv>
-          <Unicode>de haren haugen, een wit onderhemd, een geel wollen borst-</Unicode>
+          <Unicode>de haren hangen, een wit onderhemd, een geel wollen borst-</Unicode>
         </TextEquiv>
       </TextLine>
     </TextRegion>

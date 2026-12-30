@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:58:43.078086+00:00</Created>
-        <LastChange>2026-12-26T16:59:32.913549+00:00</LastChange>
+        <LastChange>2026-12-30T12:00:38.875245+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p135.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_a7c8ad34"  custom="structure {type:text;}">
@@ -140,8 +140,8 @@
       <TextLine id="eSc_line_11510c56" custom="structure {type:default;}">
         <Coords points="90,1084 90,1098 1242,1095 1243,1082 1240,1062 1103,1062 1081,1051 1080,1051 1079,1051 1077,1051 1047,1060 1029,1050 1028,1050 1026,1050 1025,1050 1024,1050 1022,1050 1005,1060 969,1050 968,1050 966,1050 965,1050 937,1060 924,1050 922,1050 921,1050 920,1050 918,1050 895,1059 849,1050 847,1050 846,1050 845,1050 826,1060 651,1055 649,1055 648,1055 647,1055 639,1062 625,1051 624,1051 623,1051 589,1051 588,1051 587,1051 585,1051 568,1062 533,1051 532,1051 530,1051 529,1051 528,1051 516,1060 496,1051 494,1051 493,1051 492,1051 472,1059 430,1051 429,1051 427,1051 398,1062 383,1051 382,1051 381,1051 379,1051 378,1051 345,1060 331,1051 330,1051 328,1051 258,1051 256,1051 255,1051 230,1063 89,1063 90,1084"/>
         <Baseline points="90,1084 1243,1082"/>
-        <TextEquiv conf="0.9945866713921229">
-          <Unicode>een groot Moeder-Gods-beeld op een voetstuk. De kerk eenigs¬</Unicode>
+        <TextEquiv>
+          <Unicode>een groot Moeder-Gods-beeld op een voetstuk. De kerk eenigs-</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_d0fbc4f6" custom="structure {type:default;}">

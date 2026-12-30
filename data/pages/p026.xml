@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:52:52.992882+00:00</Created>
-        <LastChange>2026-12-26T16:07:27.071497+00:00</LastChange>
+        <LastChange>2026-12-30T11:51:57.932814+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p026.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_b3d0e65e"  custom="structure {type:text;}">
@@ -70,8 +70,8 @@
       <TextLine id="eSc_line_8a80df0b" custom="structure {type:default;}">
         <Coords points="1143,888 1132,869 792,863 791,863 790,863 788,863 780,869 616,864 615,864 613,864 612,864 604,871 187,864 185,864 184,864 183,864 183,865 181,865 180,867 181,896 181,907 1148,911 1150,893 1144,884 1143,888"/>
         <Baseline points="181,896 1150,893"/>
-        <TextEquiv conf="0.9917293808289936">
-          <Unicode>Geboren te Amsterdam 22 November 1788, overleden al laar</Unicode>
+        <TextEquiv>
+          <Unicode>Geboren te Amsterdam 22 November 1788, overleden aldaar</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_33192ee5" custom="structure {type:default;}">
@@ -228,7 +228,7 @@
         <Coords points="873,1997 867,1994 803,1989 802,1989 800,1989 776,1996 756,1988 755,1988 754,1988 752,1988 751,1988 742,1996 718,1988 716,1988 715,1988 643,1994 625,1988 624,1988 623,1988 621,1988 603,1996 562,1989 561,1989 494,1996 469,1988 468,1988 466,1988 465,1988 464,1988 464,1989 458,1994 458,2020 458,2029 478,2040 480,2040 481,2041 545,2041 545,2040 546,2040 580,2030 714,2040 715,2040 716,2040 739,2030 763,2040 764,2040 766,2040 767,2040 795,2030 818,2040 819,2040 821,2040 882,2029 882,2020 882,2001 873,1997"/>
         <Baseline points="458,2020 882,2020"/>
         <TextEquiv>
-          <Unicode>Paneel. H. O.67. B. 0.54.</Unicode>
+          <Unicode>Paneel. H. 0.67. B. 0.54.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_dce75ada" custom="structure {type:default;}">

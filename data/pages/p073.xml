@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:54:19.742459+00:00</Created>
-        <LastChange>2026-12-26T16:42:31.261763+00:00</LastChange>
+        <LastChange>2026-12-30T11:59:07.682744+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p073.jpg" imageWidth="1488" imageHeight="2409">
     <TextRegion id="eSc_textblock_6baa8f4f"  custom="structure {type:text;}">
@@ -32,8 +32,8 @@
       <TextLine id="eSc_line_e1e72efb" custom="structure {type:default;}">
         <Coords points="616,475 616,487 1139,487 1139,475 1139,448 1117,440 1115,440 1114,440 1112,440 1091,448 1021,448 999,437 997,437 962,437 961,437 960,437 958,437 948,447 936,437 934,437 933,437 900,437 898,437 897,437 879,447 854,437 853,437 851,437 850,437 823,448 807,437 806,437 804,437 803,437 802,437 779,447 728,437 727,437 725,437 724,437 712,445 676,438 675,438 673,438 672,438 658,447 636,437 634,437 633,437 632,437 630,437 616,447 616,475"/>
         <Baseline points="616,475 1139,475"/>
-        <TextEquiv conf="0.9536626912080325">
-          <Unicode>Geteekend: J. V. MoREL Ft.</Unicode>
+        <TextEquiv>
+          <Unicode>Geteekend: J. V. Morel Ft.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_674623fd" custom="structure {type:default;}">
@@ -158,7 +158,7 @@
         <Coords points="218,1322 218,1331 1257,1326 1258,1316 1256,1295 1134,1295 1112,1286 1111,1286 1110,1286 981,1295 814,1287 812,1287 811,1287 790,1295 737,1287 736,1287 692,1288 691,1288 689,1288 679,1296 538,1288 537,1288 535,1288 507,1296 231,1290 230,1290 229,1290 216,1295 218,1322"/>
         <Baseline points="218,1322 1258,1316"/>
         <TextEquiv>
-          <Unicode>Antonius Pius werd door Keizer Adrianus tot opvolger aan-</Unicode>
+          <Unicode>Antoninus Pius werd door Keizer Adrianus tot opvolger aan-</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_e96febee" custom="structure {type:default;}">
@@ -199,8 +199,8 @@
       <TextLine id="eSc_line_3bd88e13" custom="structure {type:default;}">
         <Coords points="103,1560 103,1569 1254,1576 1257,1560 1256,1540 989,1532 988,1532 775,1539 700,1532 699,1532 697,1532 681,1539 632,1532 630,1532 629,1532 605,1539 535,1532 534,1532 444,1539 387,1532 385,1532 384,1532 383,1532 373,1540 293,1540 273,1532 271,1532 163,1532 162,1532 160,1532 133,1539 103,1532 103,1560"/>
         <Baseline points="103,1560 1257,1560"/>
-        <TextEquiv conf="0.9792637068833878">
-          <Unicode>in toepassing :, Liever wil ik het leven van een medeburger sparen,</Unicode>
+        <TextEquiv>
+          <Unicode>in toepassing : ,,Liever wil ik het leven van een medeburger sparen,</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_37029c1d" custom="structure {type:default;}">

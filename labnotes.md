@@ -66,3 +66,16 @@
 > ***NEEDS ATTENTION:***
 > - Finish correcting the 23 pages of HTR
 ----
+### Wednesday 30/12
+- **Goal**: Continue with HTR and correcting the output. For the first 23 pages I transcribed the entire page, but to save time on the other pages I will only be using the parts that contain the text I need for the selection. This means only selecting that text to execute the HTR. Last, I will calculate the CER for the transcribed and corrected pages/fragments.
+
+    - For the HTR corrections, these are the rules I apply: 
+        - Small capitals become lowercased
+        - Artist's names as title of their subsection become capitals, as printed
+        - Titles of artworks become capitals, as printed
+        - Hyphenation in the text change from "¬" to "-"
+        - Handwritten notes get their own lines
+        - Any and all misprints or spelling mistakes will be written as printed
+        - The first 23 pages were corrected in full, as a sample for the CER. On the other 47 pages, only the selected works will be corrected due to time constraints; the rest is raw HTR output.
+
+- **Result**: 

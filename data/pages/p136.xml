@@ -3,7 +3,7 @@
   <Metadata>
 	<Creator>escriptorium</Creator>
 	<Created>2026-12-26T12:58:49.822048+00:00</Created>
-        <LastChange>2026-12-26T17:01:32.602434+00:00</LastChange>
+        <LastChange>2026-12-30T12:03:36.351580+00:00</LastChange>
   </Metadata>
   <Page imageFilename="p136.jpg" imageWidth="1380" imageHeight="2405">
     <TextRegion id="eSc_textblock_1611e7bb"  custom="structure {type:text;}">
@@ -249,18 +249,18 @@
           <Unicode>Tegen den achterwand ziet men eene kast met veel boeken.</Unicode>
         </TextEquiv>
       </TextLine>
-      <TextLine id="eSc_line_2c7977a9" custom="structure {type:default;}">
-        <Coords points="217,1993 217,2005 845,2002 846,1990 845,1966 826,1958 825,1958 823,1958 605,1965 557,1958 556,1958 512,1966 353,1960 351,1960 266,1966 221,1960 220,1960 219,1960 217,1960 217,1961 216,1961 217,1993"/>
-        <Baseline points="217,1993 846,1990"/>
-        <TextEquiv conf="0.993733403010246">
-          <Unicode>Tentoonstelling te &#x27;s Gravenhage, 1827.</Unicode>
-        </TextEquiv>
-      </TextLine>
       <TextLine id="eSc_line_cc3592c4" custom="structure {type:default;}">
         <Coords points="621,1944 621,1958 1144,1958 1144,1941 1141,1918 1047,1918 1029,1906 1028,1906 1026,1906 997,1906 996,1906 994,1906 993,1906 993,1907 982,1917 952,1910 950,1910 891,1917 881,1909 881,1907 879,1907 878,1907 854,1907 853,1907 851,1907 850,1907 833,1918 805,1907 803,1907 802,1907 800,1907 799,1907 799,1909 790,1918 756,1918 728,1907 727,1907 726,1907 724,1907 723,1907 708,1918 687,1907 685,1907 635,1907 633,1907 632,1907 631,1907 631,1909 620,1917 621,1944"/>
         <Baseline points="621,1944 1144,1941"/>
         <TextEquiv>
           <Unicode>Geteekend: B. van Eycken.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_2c7977a9" custom="structure {type:default;}">
+        <Coords points="217,1993 217,2005 845,2002 846,1990 845,1966 826,1958 825,1958 823,1958 605,1965 557,1958 556,1958 512,1966 353,1960 351,1960 266,1966 221,1960 220,1960 219,1960 217,1960 217,1961 216,1961 217,1993"/>
+        <Baseline points="217,1993 846,1990"/>
+        <TextEquiv conf="0.993733403010246">
+          <Unicode>Tentoonstelling te &#x27;s Gravenhage, 1827.</Unicode>
         </TextEquiv>
       </TextLine>
       <TextLine id="eSc_line_34fe674c" custom="structure {type:default;}">
