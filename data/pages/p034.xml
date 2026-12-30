@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:41:25.194044+00:00</Created>
+        <LastChange>2026-12-30T16:03:47.429247+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p034.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_1976fb8b"  custom="structure {type:text;}">
+      <Coords points="715,229 699,292 636,271 631,240 655,219"/>
+      <TextLine id="eSc_line_5b2f1022" custom="structure {type:default;}">
+        <Coords points="696,225 688,224 643,225 643,227 645,261 645,279 704,276 704,259 700,225 696,225"/>
+        <Baseline points="645,261 704,259"/>
+        <TextEquiv conf="0.999555766582489">
+          <Unicode>34</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_47696e96"  custom="structure {type:text;}">
+      <Coords points="1244,336 1260,342 1260,474 1132,518 1143,623 1111,645 813,645 779,591 704,581 240,575 203,570 180,533 80,517 74,379 96,331 628,326"/>
+      <TextLine id="eSc_line_70fa8ee8" custom="structure {type:default;}">
+        <Coords points="1246,336 1232,335 1219,335 1206,335 1192,335 1179,335 1172,334 1083,339 1030,332 1018,332 1010,331 942,336 886,330 885,330 883,330 882,330 870,339 831,339 818,330 817,330 815,330 814,330 750,336 727,330 726,330 724,330 669,338 589,338 576,328 575,328 573,328 572,328 435,336 413,328 411,328 410,328 365,335 354,327 350,328 343,328 304,336 168,336 151,330 149,330 136,330 127,330 93,335 82,356 82,362 81,371 127,379 128,379 160,372 203,379 204,379 371,372 381,380 382,380 383,380 385,380 450,374 465,380 466,380 468,382 591,382 591,380 592,380 593,380 603,374 671,382 672,382 673,382 688,375 779,382 780,382 851,375 886,382 887,382 1252,378 1254,367 1254,339 1246,336"/>
+        <Baseline points="82,362 1254,367"/>
+        <TextEquiv>
+          <Unicode>met vuur aan den haard, een cierlijke armstoel en vooraan</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_ea2873fb" custom="structure {type:default;}">
+        <Coords points="82,410 81,419 92,426 93,426 94,426 96,426 181,420 363,428 365,428 366,428 394,420 427,428 429,428 430,428 500,422 512,430 513,430 514,430 516,430 814,423 897,431 898,431 899,431 921,423 953,431 954,431 956,431 1025,423 1065,431 1067,431 1250,422 1251,414 1250,390 1194,383 1192,383 1139,390 1127,382 1125,382 1124,382 1056,382 1055,382 1053,382 1052,382 1040,390 972,383 970,383 895,390 862,380 861,380 859,380 719,382 718,382 716,382 707,388 639,380 637,380 522,388 472,379 470,379 417,387 331,379 330,379 173,387 82,383 82,410"/>
+        <Baseline points="82,410 1251,414"/>
+        <TextEquiv conf="0.999483109666751">
+          <Unicode>een vuurscherm met gesneden raamwerk, eene tang, een</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_4cab333a" custom="structure {type:default;}">
+        <Coords points="81,458 80,471 756,480 758,480 1251,474 1252,460 1252,435 1227,426 1226,426 1224,426 1182,434 1035,426 1033,426 1032,426 1002,432 910,426 909,426 907,426 906,426 895,434 810,434 798,426 796,426 795,426 727,426 726,426 724,426 695,434 667,426 665,426 664,426 612,432 550,424 549,424 548,424 546,424 533,432 405,424 403,424 402,424 367,434 319,434 302,424 300,424 299,424 298,424 272,434 201,434 175,424 173,424 172,424 81,431 81,458"/>
+        <Baseline points="81,458 1252,460"/>
+        <TextEquiv conf="0.9997353336167714">
+          <Unicode>stoffer op den vloer en tegen de tafel eene lei met een sponsje</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_b840cad0" custom="structure {type:default;}">
+        <Coords points="80,506 80,518 120,521 128,529 128,530 129,530 131,530 132,530 224,518 224,506 224,483 80,483 80,506"/>
+        <Baseline points="80,506 224,506"/>
+        <TextEquiv conf="0.9994010669844491">
+          <Unicode>er aan.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_ad9e77bc" custom="structure {type:default;}">
+        <Coords points="205,553 204,565 334,574 335,574 336,574 338,574 349,567 423,574 425,574 488,567 505,575 506,575 508,575 509,575 541,567 619,575 620,575 683,569 716,577 718,577 719,578 827,578 827,577 829,577 830,577 841,569 850,577 851,577 853,577 854,577 905,569 934,577 936,577 937,578 1059,578 1059,577 1060,577 1092,567 1093,555 1092,529 1052,519 920,519 918,519 917,519 915,519 906,527 575,518 573,518 572,518 544,526 488,518 405,518 403,518 402,518 401,518 386,527 336,527 327,518 326,518 324,518 323,518 322,518 299,526 228,518 227,518 225,518 205,523 205,553"/>
+        <Baseline points="205,553 1093,555"/>
+        <TextEquiv conf="0.9982508055188439">
+          <Unicode>Aan de zoldering hangt een koperen kroontje.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_699787fb" custom="structure {type:default;}">
+        <Coords points="802,625 802,637 1121,641 1123,641 1124,641 1125,641 1125,639 1131,633 1131,621 1129,591 1096,582 1095,582 1093,582 1092,582 1071,594 1033,594 1022,583 1022,582 1021,582 1020,582 1018,582 1017,582 1016,582 1000,594 966,583 965,583 964,583 962,583 961,583 961,585 949,595 906,595 894,585 894,583 893,583 891,583 890,583 889,583 887,583 877,593 865,583 863,583 862,583 814,583 813,583 811,583 810,583 810,585 800,594 802,625"/>
+        <Baseline points="802,625 1131,621"/>
+        <TextEquiv conf="0.9993371893377865">
+          <Unicode>(Niet geteekend.)</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

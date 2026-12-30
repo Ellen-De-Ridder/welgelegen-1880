@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:42:38.555972+00:00</Created>
+        <LastChange>2026-12-30T16:42:06.036650+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p125.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_1a875bbd"  custom="structure {type:text;}">
+      <Coords points="758,197 763,244 742,265 668,249 668,203 692,192"/>
+      <TextLine id="eSc_line_ef233fe5" custom="structure {type:default;}">
+        <Coords points="724,195 711,193 702,192 671,199 671,200 673,239 673,251 751,252 752,236 750,197 734,195 724,195"/>
+        <Baseline points="673,239 752,236"/>
+        <TextEquiv conf="0.9995255271593729">
+          <Unicode>125</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_d51e0a0d"  custom="structure {type:text;}">
+      <Coords points="1282,304 1298,320 1293,538 1192,581 1180,645 1159,661 684,661 645,597 128,581 139,304 687,299"/>
+      <TextLine id="eSc_line_f264ea5c" custom="structure {type:default;}">
+        <Coords points="1243,303 1230,303 1218,303 1216,303 1215,303 1214,303 1199,313 1162,303 1160,303 1159,303 1108,313 1081,303 1080,303 1079,303 1077,303 1049,309 1040,303 1039,303 1037,303 957,303 956,303 887,315 846,304 845,304 843,304 842,304 841,304 825,315 810,304 809,304 807,304 768,304 767,304 766,304 728,315 613,304 612,304 611,304 609,304 591,316 492,316 472,307 470,307 469,307 468,307 449,317 327,317 307,309 306,309 304,309 246,316 207,307 205,307 204,307 141,316 135,334 135,342 135,352 387,359 389,359 437,352 500,359 501,359 566,351 601,358 603,358 604,358 625,351 676,358 677,358 879,351 899,358 901,358 902,358 978,350 1004,356 1005,356 1006,356 1049,350 1069,356 1071,356 1072,356 1104,350 1286,350 1287,338 1285,312 1247,303 1243,303"/>
+        <Baseline points="135,342 1287,338"/>
+        <TextEquiv conf="0.9994494994481404">
+          <Unicode>liggen, eenigen staan, of doen zich te goed bij de ruif. Ter</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6f1ee9fe" custom="structure {type:default;}">
+        <Coords points="135,387 135,399 1286,399 1287,384 1285,362 1235,352 1234,352 1232,352 1207,360 1016,352 1014,352 961,360 950,352 949,352 948,352 887,352 886,352 885,352 883,352 870,360 759,352 758,352 691,362 570,362 554,354 553,354 552,354 494,362 133,355 135,387"/>
+        <Baseline points="135,387 1287,384"/>
+        <TextEquiv conf="0.999740449651595">
+          <Unicode>linkerzijde is eene stalpomp, een bezem ligt er bij en aan den</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_6aa79dab" custom="structure {type:default;}">
+        <Coords points="137,434 137,452 760,444 1266,450 1267,450 1269,450 1289,442 1289,431 1287,408 1267,399 1266,399 1265,399 1263,399 1235,407 1206,399 1204,399 1203,399 1202,399 1178,408 1077,408 1065,399 1064,399 1063,399 1061,399 1060,399 1045,406 909,399 907,399 839,407 782,399 780,399 779,399 778,399 766,407 694,400 692,400 691,400 690,400 679,408 636,400 635,400 556,407 521,400 520,400 518,400 517,400 505,410 363,410 351,400 350,400 349,400 347,400 136,406 137,434"/>
+        <Baseline points="137,434 1289,431"/>
+        <TextEquiv>
+          <Unicode>wand hangt eene rattenval. Aan den rechterkant, een hooi-</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_ee737688" custom="structure {type:default;}">
+        <Coords points="135,479 135,493 1283,493 1285,482 1285,458 1251,448 1250,448 1248,448 1111,456 1069,448 1068,448 1067,448 1033,456 996,448 994,448 902,456 890,448 889,448 887,448 886,448 796,455 708,447 707,447 640,456 347,456 323,447 322,447 320,447 319,447 318,447 306,456 246,456 135,446 135,479"/>
+        <Baseline points="135,479 1285,482"/>
+        <TextEquiv conf="0.9984541030253394">
+          <Unicode>klamp en in eene, aan een paal hangende mand, zit eene kip.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_da743028" custom="structure {type:default;}">
+        <Coords points="133,527 133,541 1282,546 1285,527 1283,505 1239,503 1227,494 1226,494 1224,494 1223,494 1111,502 1084,494 1083,494 1081,494 1080,494 1055,502 1026,494 1025,494 1024,494 977,503 942,494 941,494 940,494 938,494 909,503 734,503 715,494 714,494 712,494 711,494 684,503 621,503 603,494 601,494 600,494 599,494 597,494 585,503 541,503 520,494 518,494 517,494 516,494 496,503 470,494 469,494 468,494 466,494 465,494 451,502 395,497 394,497 393,497 369,503 316,494 315,494 314,494 312,494 299,505 258,505 200,494 199,494 197,494 177,503 164,494 163,494 161,494 160,494 133,494 133,527"/>
+        <Baseline points="133,527 1285,527"/>
+        <TextEquiv conf="0.9997194717670309">
+          <Unicode>In den achterwand, komt een knaap over de onderdeur kijken</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_d5df7ffd" custom="structure {type:default;}">
+        <Coords points="132,570 131,586 1113,595 1115,595 1158,589 1159,575 1158,554 1093,543 1092,543 648,551 625,541 624,541 623,541 621,541 597,550 546,541 545,541 504,549 477,541 476,541 474,541 473,541 472,541 458,550 367,550 355,539 354,539 353,539 351,539 350,539 324,549 264,542 263,542 132,547 132,570"/>
+        <Baseline points="132,570 1159,575"/>
+        <TextEquiv conf="0.9998432935452929">
+          <Unicode>en men ziet naar buiten in een aangenaam landschap.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_27794f4a" custom="structure {type:default;}">
+        <Coords points="681,641 680,656 696,664 698,664 699,664 915,657 933,665 934,665 936,665 937,665 962,658 1021,658 1028,664 1028,665 1029,665 1030,665 1032,665 1163,657 1164,644 1163,618 1040,618 1022,606 1021,606 1020,606 973,606 972,606 970,606 969,606 969,607 958,618 944,618 933,607 933,606 932,606 930,606 929,606 928,606 890,615 873,605 871,605 870,605 869,605 867,605 847,614 805,614 796,606 796,605 795,605 794,605 792,605 791,605 775,613 739,606 738,606 736,606 735,606 726,613 715,605 714,605 712,605 711,605 710,605 681,611 681,641"/>
+        <Baseline points="681,641 1164,644"/>
+        <TextEquiv>
+          <Unicode>Geteekend: A. Winter f.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>

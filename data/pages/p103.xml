@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"  standalone="yes"?>
+<PcGts xmlns="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15 http://schema.primaresearch.org/PAGE/gts/pagecontent/2019-07-15/pagecontent.xsd">
+  <Metadata>
+	<Creator>escriptorium</Creator>
+	<Created>2026-12-30T12:42:16.219212+00:00</Created>
+        <LastChange>2026-12-30T16:34:56.162604+00:00</LastChange>
+  </Metadata>
+  <Page imageFilename="p103.jpg" imageWidth="1380" imageHeight="2405">
+    <TextRegion id="eSc_textblock_c7c61933"  custom="structure {type:text;}">
+      <Coords points="736,138 736,191 720,207 652,196 641,154 660,133"/>
+      <TextLine id="eSc_line_c809dd5a" custom="structure {type:default;}">
+        <Coords points="728,138 707,136 702,136 688,134 684,133 648,142 648,144 651,177 651,188 704,196 706,196 707,196 735,184 735,173 732,145 728,138"/>
+        <Baseline points="651,177 735,173"/>
+        <TextEquiv conf="0.9994511405626932">
+          <Unicode>103</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+    <TextRegion id="eSc_textblock_b556dada"  custom="structure {type:text;}">
+      <Coords points="1239,245 1266,256 1266,335 1085,388 1148,411 1143,452 861,463 870,479 843,522 652,527 581,565 235,565 219,554 230,470 512,470 609,438 538,415 246,420 217,394 112,394 101,251 129,240"/>
+      <TextLine id="eSc_line_3aa719b9" custom="structure {type:default;}">
+        <Coords points="105,248 105,279 104,288 1255,293 1258,281 1256,256 1211,245 1210,245 1108,255 970,248 969,248 898,255 869,245 867,245 866,245 865,245 837,253 809,245 807,245 806,245 805,245 767,255 728,245 727,245 726,245 688,252 676,244 675,244 673,244 672,244 671,244 643,253 629,244 628,244 627,244 625,244 577,253 429,244 427,244 375,253 312,244 311,244 310,244 287,255 195,255 175,244 173,244 172,244 171,244 169,244 155,253 113,244 105,248"/>
+        <Baseline points="105,279 1258,281"/>
+        <TextEquiv conf="0.9964416769512913">
+          <Unicode>hoek van den grijzen wand is ten deele een groen gordijn,</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_9504c269" custom="structure {type:default;}">
+        <Coords points="106,320 106,326 106,339 189,339 200,346 201,346 203,346 204,346 256,339 312,346 314,347 457,347 457,346 458,346 478,339 553,339 565,346 566,346 568,346 569,346 1258,339 1259,326 1259,305 1230,293 1228,293 1227,293 1178,301 1167,293 1166,293 1164,293 1115,293 1113,293 1112,293 1076,304 1026,293 1025,293 847,304 831,293 830,293 829,293 827,293 788,301 776,293 775,293 774,293 703,293 702,293 700,293 669,305 476,305 457,293 455,293 454,293 453,293 377,300 318,293 316,293 315,293 314,293 299,303 243,304 209,293 208,293 207,293 205,293 204,293 188,305 110,305 106,320"/>
+        <Baseline points="106,326 1259,326"/>
+        <TextEquiv conf="0.9959559440612793">
+          <Unicode>aan de rechterzijde is eene schilderij in zwarte achtkante</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7f179ff6" custom="structure {type:default;}">
+        <Coords points="105,342 105,371 104,388 116,395 117,395 119,395 375,392 377,374 375,348 304,346 295,336 294,336 292,336 291,336 290,336 263,344 242,336 240,336 239,336 238,336 236,336 236,338 227,347 184,347 175,338 173,338 172,338 171,338 169,338 153,344 145,336 145,335 144,335 143,335 141,335 106,339 105,342"/>
+        <Baseline points="105,371 377,374"/>
+        <TextEquiv conf="0.9998184852302074">
+          <Unicode>lijst zichtbaar.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_7b66c745" custom="structure {type:default;}">
+        <Coords points="639,439 639,454 1141,452 1141,439 1141,414 1085,404 1084,404 1020,412 993,400 992,400 990,400 989,400 988,400 988,402 976,414 957,414 937,400 936,400 934,400 933,400 932,400 930,400 930,402 918,414 902,414 890,402 890,400 889,400 887,400 870,400 869,400 867,400 843,412 818,400 817,400 815,400 814,400 813,400 813,402 800,414 768,414 742,400 740,400 739,400 738,400 736,400 724,411 714,402 714,400 712,400 711,400 655,400 653,400 652,400 651,400 639,410 639,439"/>
+        <Baseline points="639,439 1141,439"/>
+        <TextEquiv>
+          <Unicode>Geteekend: G. A. Schmidt.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_35b25e99" custom="structure {type:default;}">
+        <Coords points="482,470 481,470 480,470 478,470 478,471 472,478 232,478 224,491 224,502 224,515 819,519 821,519 822,519 846,511 846,498 845,476 827,468 826,468 825,468 707,475 659,468 657,468 656,468 632,476 520,470 518,470 517,470 502,476 484,470 482,470"/>
+        <Baseline points="224,502 846,498"/>
+        <TextEquiv conf="0.9918416753793374">
+          <Unicode>Tentoonstelling te ’s Gravenhage, 1827.</Unicode>
+        </TextEquiv>
+      </TextLine>
+      <TextLine id="eSc_line_372a599e" custom="structure {type:default;}">
+        <Coords points="221,526 223,547 223,565 573,567 575,567 576,567 577,567 584,561 584,545 581,523 402,517 401,517 365,523 236,518 235,518 234,518 221,523 221,526"/>
+        <Baseline points="223,547 584,545"/>
+        <TextEquiv conf="0.9997345123972211">
+          <Unicode>Aangekocht voor f 90.</Unicode>
+        </TextEquiv>
+      </TextLine>
+    </TextRegion>
+  </Page>
+</PcGts>
