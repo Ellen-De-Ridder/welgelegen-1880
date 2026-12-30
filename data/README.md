@@ -2,7 +2,7 @@
 
 Built with Python 3.12. Packages are listed in requirements.txt.
 
-| File | What it is |
+| File | Contents / function |
 |---|---|
 | beschrijvingen.pdf | Scan of the 1880 catalogue |
 | catalog.csv | My own dataset of the 183 works in the catalogue, made by hand (separator: semicolon) |
